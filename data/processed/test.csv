@@ -1,0 +1,71 @@
+id,kalimat,vague,ambigu,jenis_ambigu,kata_penyebab,sumber,id_dokumen
+REQ-0210,"User interface nasabah harus intuitif, seperti bahwa 99% dari nasabah yang baru menggunakan ATM dapat menyelesaikan transaksi perbankannya tanpa bantuan orang lain.",1,0,,intuitif,skpl_pdf,skpl_01_atm
+REQ-0211,Nasabah akan diminta untuk memasukkan kartu ATM.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0212,Ini akan menjadi tampilan default pada saat mesin ATM tidak digunakan.,0,1,rujukan,ini,skpl_pdf,skpl_01_atm
+REQ-0213-1,Validasi kartu ATM dilakukan untuk memvalidasi waktu kadaluarsa kartu ATM.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0214-1,"Jika kartu ATM yang dimasukkan ternyata kadaluarsa, maka akan muncul pesan ‘kartu tidak dapat digunakan karena kadaluarsa dan nasabah diminta untuk menghubungi pihak Bank’.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0214-2,Validasi kartu yang tidak terdaftar dalam list hilang atau dicuri.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0215,"Jika kartu ATM tersebut telah dilaporkan hilang, maka akan muncul pesan ‘kartu tidak dapat digunakan karena telah dilaporkan hilang’.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0216-1,"Jika kartu ATM tersebut telah dilaporkan dicuri, maka akan muncul pesan ‘kartu tidak dapat digunakan karena telah dilaporkan dicuri’.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0216-2,Jika tidak lolos validasi kartu ini secara otomatis kartu ATM tidak dapat diambil kembali oleh Nasabah yang bersangkutan.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0218,"Jika kartu cacat, maka akan muncul pesan ‘kartu tidak dapat digunakan karena cacat dan nasabah diharap untuk menghubungi pihak Bank’.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0219-1,Validasi kartu untuk akun yang masih aktif.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0219-2,"Jika tidak, muncul pesan bahwa ‘akun terkunci’.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0219-3,"Untuk kartu ATM yang telah divalidasi, nasabah akan diminta untuk memilih bahasa.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0220,Selain itu akan muncul juga pesan agar nasabah menutup jarinya ketika memasukkan PIN.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0221,Nasabah juga diingatkan untuk tidak memberitahukan PIN kepada orang lain.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0223,"Jika PIN yang dimasukkan tidak cocok, maka system akan meminta nasabah untuk memasukkan kembali PIN yang benar.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0224,"Jika nasabah memasukkan PIN yang salah sebanyak 3 kali berturut-turut pada hari yang sama, maka kartu ATM tersebut tidak dapat dikeluarkan lagi dari mesin ATM.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0225-1,"Setelah validasi kartu ATM dan PIN sukses, Nasabah diminta memilih jenis transaksi perbankan yang diinginkan.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0226,"Setiap menu yang meminta nasabah untuk memasukkan nilai, terdapat opsi salah dan benar.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0227,Jika opsi salah dipilih atau nilai yang dimasukkan salah maka system akan kembali menampilkan menu tersebut.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0228-1,System akan menampilkan informasi saldo nasabah yang bersangkutan.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0229,System akan menampilkan opsi nominal rupiah yang bisa ditarik oleh Nasabah.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0230,"Nominal rupiah yang ditampilkan yaitu Rp. 100.000, Rp. 300.000, Rp. 500.000, Rp. 1.000.000, Rp. 1.250.000, dan Lainnya (nasabah dimungkinkan untuk memasukkan nominal yang diinginkan).",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0231,Apabila nilai yang dimasukan >Rp. 1.250.000 maka system akan memunculkan kembali form input nominal yang ingin ditarik.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0232,"System akan menampilkan bank-bank yang tergabung dengan Sistem ATM ini, dan meminta kepada Nasabah untuk memilih bank yang dituju.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0233,Setelah itu nasabah akan diminta memasukkan nomor rekening yang dituju.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0234,Selanjutnya nasabah juga diminta memasukkan nominal rupiah yang akan ditransfer.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0235,"System kemudian akan mengkonfirmasi nomor rekening, pemilik rekening, dan nominal rupiah yang akan dikirim.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0236,"Jika Nasabah sudah membenarkan data tersebut maka transaksi akan dilakukan, jika tidak system akan kembali meminta memasukkan nomor rekening seperti di atas.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0237-1,System akan menampilkan jenis-jenis pembayaran yang bisa dipilih oleh Nasabah.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0238-1,System meminta nasabah untuk memasukkan nomor pelanggan PLN-nya.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0238-2,"System kemudian akan menampilkan ID pelanggan, Nama Pelanggan, dan jumlah tagihan, serta periode pembayaran.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0239,"Jika nasabah telah mengkonfirm, system akan melakukan pembayaran Listrik/PLN sesuai dengan ID tesebut.",0,1,rujukan,id tesebut,skpl_pdf,skpl_01_atm
+REQ-0240,System meminta nasabah untuk memilih provider yang digunakan.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0241,System kemudian akan meminta nasabah untuk memasukkan nomor teleponnya.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0242,"System kemudian akan menampilkan Nomor telepon pelanggan, Nama Pelanggan, dan jumlah tagihan, serta periode pembayaran.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0243,"Jika nasabah telah mengkonfirm, system akan melakukan pembayaran Telepon/HP sesuai dengan ID tesebut.",0,1,rujukan,id tesebut,skpl_pdf,skpl_01_atm
+REQ-0244,System meminta nasabah untuk memilih jenis kartu kredit yang digunakan.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0245,System kemudian akan meminta nasabah untuk memasukkan nomor kartu kreditnya.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0246,System akan meminta pelanggan untuk memasukkan jumlah pembayarannya.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0247,"System kemudian akan mengkonfirmasi data yang dimasukan dengan menampilkan nomor kartu kredit pelanggan, Nama Pelanggan, dan jumlah tagihan pelanggan.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0248,"Jika nasabah telah mengkonfirm, system akan melakukan pembayaran Kartu Kredit sesuai dengan ID tesebut.",0,1,rujukan,id tesebut,skpl_pdf,skpl_01_atm
+REQ-0249,Jika opsi itu dipilih maka system akan logout dan kartu akan otomatis keluar dari mesin.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0250,"Setiap selesai melakukan transaksi perbankan, jika nasabah memilih opsi ingin melakukan transaksi lainnya, akan kembali ke menu utama.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0251,"Jika tidak, system akan otomatis logout dan kartu akan secara otomatis keluar dari mesin.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0252,Sistem ini tetap dapat bekerja dalam kondisi cuaca yang buruk sekalipun (misalnya: pada suhu yang terlalu panas atau terlalu dingin).,1,0,,suhu yang terlalu panas atau terlalu dingin,skpl_pdf,skpl_01_atm
+REQ-0253,System ini harus memiliki kecepatan transfer data tinggi.,1,0,,kecepatan transfer data tinggi,skpl_pdf,skpl_01_atm
+REQ-0254,Daftar keluhan harus diarahkan sesuai dengan format yang terdapat pada DOKUMEN3.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0255,Sistem ini bekerja 24 jam tiap hari.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0256,Nasabah disarankan untuk mengubah PIN-nya pada pemakaian pertama.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0257-1,Nasabah diminta untuk tidak memberikan nomor PIN-nya kepada siapapun.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0257-2,Sistem akan otomatis menelan Kartu ATM jika PIN yang dimasukkan salah tiga kali berturut-turut dalam sehari.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0258-1,"Akan ada pemberitahuan ke system utama, jika uang dan kertas yang digunakan untuk mencatat transaksi dalam mesin ATM habis.",0,1,koordinasi,jika uang dan kertas yang digunakan untuk mencatat transaksi dalam mesin atm habis,skpl_pdf,skpl_01_atm
+REQ-0375,Dimana fungsi wisata adalah proses untuk mencari dan menampilkan informasi tempat wisata yang ada di Timor-Leste berdasarkan hasil rating dari pengguna wisata masa lampau.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0376,Fungsi kategori adalah proses untuk mencari dan menampilkan informasi wisata berdasarkan kategori pariwisata yang ada di TimorLeste.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0378,Fungsi tampil wisata (SKPL-M-Guide-01-01) Fungsi ini merupakan fungsi yang digunakan untuk menampilkan informasi wisata yang ada di Timor-Leste.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0379,Fungsi tampil wisata (Rating)(SKPL-M-Guide01-02) Fungsi ini merupakan fungsi yang digunakan untuk menampilkan informasi wisata yang sudah dirating berdasarkan pwngguna wisata masa lapau yang ada di Timor-Leste.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0380,Fungsi tampil Konsultasi (SKPL-M-Guide-02) Fungsi tampil kosultasi merupakan fungsi yang digunakan untuk menampilkan informasi berdasarkan atribut yang dijadikan parameter dalam membantu wisatawan untuk merencanakan destinasinya -UAJY dan bersifat rahasia.,1,0,,atribut yang dijadikan parameter,skpl_pdf,skpl_04_mguide_wisata
+REQ-0381,Fungsi tampil Kategori (SKPL-M-Guide-03) Fungsi tampil kategori merupakan fungsi yang digunakan untuk menampilkan informasi wisata berdasarkan tipe wisata yang ada di Timor-Leste.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0382,Fungsi tampil Tipe Wisata (SKPL-M-Guide-0301) Fungsi ini merupakan fungsi yang digunakan untuk menampilkan informasi tipe wisata modern yang ada di Timor-Leste.,1,0,,modern,skpl_pdf,skpl_04_mguide_wisata
+REQ-0383,Fungsi tampil Rating Wisata (SKPL-M-Guide-0302) Fungsi ini merupakan fungsi yang digunakan untuk menampilkan informasi tipe wisata yang sudah dirating berdasarkan obyek wisata yang ada di Timor-Leste.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0384,Keterbatasan perangkat lunak Menggunakan perangkat lunak Android dengan versi minimal Android 3.0 (Honeycomb) dan versi maksimal Android 4.4 (KitKat).,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0385,Sistem ini hanya bisa dijalankan pada perangkat mobile yang menggunakan sistem operasi Android.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0386,"Antarmuka pemakai Pengguna berinteraksi dengan antarmuka yang ditampilkan oleh aplikasi M-Guide berupa teks, gambar dan maps.",0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0387,Autentikasi Pengguna: Sistem harus menyediakan fitur login dan logout sesuai dengan peran pengguna.,0,0,,,skpl_pdf,skpl_05_manajemen_restoran
+REQ-0388,"Manajemen Pesanan: Sistem harus memungkinkan pengguna untuk membuat, melihat, dan memperbarui status pesanan.",0,0,,,skpl_pdf,skpl_05_manajemen_restoran
+REQ-0389,Pengelolaan Meja: Sistem harus menyediakan fitur untuk mengelola meja dan reservasi.,0,0,,,skpl_pdf,skpl_05_manajemen_restoran
+REQ-0390,Pengelolaan Inventori: Sistem harus memungkinkan pengelolaan stok bahan makanan dan barang lainnya.,1,0,,lainnya,skpl_pdf,skpl_05_manajemen_restoran
+REQ-0391,Pengelolaan Keuangan: Sistem harus mencatat transaksi dan menyajikan laporan keuangan.,0,0,,,skpl_pdf,skpl_05_manajemen_restoran
+REQ-0392,"Manajemen Karyawan: Sistem harus memungkinkan manajemen data karyawan dan jadwal kerja (Dennis et al., 2015).",0,0,,,skpl_pdf,skpl_05_manajemen_restoran

@@ -1,0 +1,505 @@
+id,kalimat,vague,ambigu,jenis_ambigu,kata_penyebab,sumber,id_dokumen
+REQ-0001,"Juru masak menekan tombol ""Berhenti"".",0,0,,,dataset_excel,geprek_resto
+REQ-0002,"Sistem kemudian mencatat nilai penghitung, tanggal, dan waktu saat tombol ditekan.",0,0,,,dataset_excel,geprek_resto
+REQ-0003,Sistem kemudian mengirimkan status produksi ke server.,0,0,,,dataset_excel,geprek_resto
+REQ-0004,"Petugas menekan tombol ""Tutup"", dan sistem kemudian mencatat tanggal, waktu, dan status outlet tutup.",0,0,,,dataset_excel,geprek_resto
+REQ-0005,Sistem kemudian mengirimkan data outlet ke server untuk diproses lebih lanjut.,1,0,,lebih lanjut,dataset_excel,geprek_resto
+REQ-0006,"Pemilik memilih menu Pemantauan Outlet, dan sistem menampilkan halaman Pemantauan Outlet.",0,0,,,dataset_excel,geprek_resto
+REQ-0007,"Sistem kemudian mengkueri tabel Outlet dan Outlet_Status, lalu menampilkan data dalam bentuk ringkasan pada halaman Pemantauan Outlet",0,0,,,dataset_excel,geprek_resto
+REQ-0008,"Pemilik memilih menu Pemantauan Dapur, dan sistem menampilkan halaman Pemantauan Dapur.",0,0,,,dataset_excel,geprek_resto
+REQ-0009,"Pemilik kemudian memilih menu pemantauan terperinci, dan sistem menampilkan data dapur termasuk jam buka, status penggorengan, dan total produksi ayam untuk hari itu.",0,0,,,dataset_excel,geprek_resto
+REQ-0010,"Pemilik memilih menu Pemantauan Pengemudi, dan sistem kemudian menampilkan halaman Pemantauan Pengemudi, yang berisi informasi dalam format kisi, termasuk setiap kendaraan, lokasinya, dan nama pengemudi.",0,0,,,dataset_excel,geprek_resto
+REQ-0011,"Pemilik kemudian memilih kisi yang diinginkan, dan sistem menampilkan informasi terperinci berdasarkan kisi yang dipilih.",0,0,,,dataset_excel,geprek_resto
+REQ-0012,"Juru masak menyalakan Pengatur Waktu Produksi dan menekan tombol ""Mulai"".",0,0,,,dataset_excel,geprek_resto
+REQ-0013,"Sistem kemudian mencatat nomor produksi, tanggal, dan waktu saat ini.",0,0,,,dataset_excel,geprek_resto
+REQ-0014,"Setelah sistem mendaftarkan angka-angka ini, ia mulai menjalankan penghitung, sambil juga mengirimkan data status produksi ke server.",0,0,,,dataset_excel,geprek_resto
+REQ-0015,"Petugas menyalakan perangkat Outlet Client, menyebabkan sistem menampilkan menu Outlet Client.",0,0,,,dataset_excel,geprek_resto
+REQ-0016,"Karyawan kemudian menekan tombol ""Buka"", dan sistem mencatat tanggal, jam buka, dan status outlet.",0,0,,,dataset_excel,geprek_resto
+REQ-0017,"Setelah data direkam, sistem mengirimkan data outlet ke server.",0,0,,,dataset_excel,geprek_resto
+REQ-0018,"Karyawan menekan tombol ""SR"" (Permintaan Stok), dan sistem menampilkan prompt yang meminta mereka untuk memasukkan jumlah permintaan stok ayam.",0,0,,,dataset_excel,geprek_resto
+REQ-0019,"Karyawan kemudian memasukkan jumlah ayam yang diminta dan menekan tombol ""Simpan"".",0,0,,,dataset_excel,geprek_resto
+REQ-0020,"Setelah tombol ditekan, permintaan stok ayam dikirim ke server oleh sistem.",0,0,,,dataset_excel,geprek_resto
+REQ-0021,"Karyawan menekan tombol ""SQ"" (Permintaan Layanan).",0,0,,,dataset_excel,geprek_resto
+REQ-0022,Sistem kemudian menampilkan daftar barang di outlet.,0,0,,,dataset_excel,geprek_resto
+REQ-0023,"Karyawan kemudian memilih item yang akan diservis, dan sistem kemudian menyimpan data item yang dipilih.",0,0,,,dataset_excel,geprek_resto
+REQ-0024,"Setelah ini selesai, sistem mengirimkan data item ke server.",0,0,,,dataset_excel,geprek_resto
+REQ-0025,"Karyawan menekan tombol ""TR"" (Transfer Request), dan sistem menampilkan jumlah ayam yang akan dipindahkan.",0,0,,,dataset_excel,geprek_resto
+REQ-0026,"Karyawan kemudian memasukkan jumlah ayam yang tersisa berdasarkan stok yang tersedia dan menekan tombol ""Simpan"".",0,0,,,dataset_excel,geprek_resto
+REQ-0027,"Setelah tombol ditekan, sistem mengirimkan data ayam yang ditransfer ke server untuk diproses lebih lanjut.",1,0,,lebih lanjut,dataset_excel,geprek_resto
+REQ-0028,"Karyawan memilih tombol ""Terima"" pada perangkat Outlet Client, kemudian sistem menampilkan pesan untuk memasukkan Jumlah Tabungan, Fit, dan Jumbo.",0,0,,,dataset_excel,geprek_resto
+REQ-0029,"Karyawan memasukkan jumlah ayam yang diterima, karyawan menekan tombol ""Simpan"".",0,0,,,dataset_excel,geprek_resto
+REQ-0030,"Sistem menyimpan data tanda terima ayam, sistem mengirimkan data tanda terima ayam ke server",0,0,,,dataset_excel,geprek_resto
+REQ-0031,"Pemilik memilih menu Jadwal Kerja, kemudian sistem menampilkan halaman Jadwal Kerja.",0,0,,,dataset_excel,geprek_resto
+REQ-0032,Pemilik memilih jadwal kerja yang akan disetujui.,0,0,,,dataset_excel,geprek_resto
+REQ-0033,"Jika pemilik setuju dengan jadwal yang diusulkan, pemilik menekan tombol ""Setuju"".",0,0,,,dataset_excel,geprek_resto
+REQ-0034,Sistem memperbarui status Jadwal Kerja ke 1.,0,0,,,dataset_excel,geprek_resto
+REQ-0035,"Jika pemilik tidak setuju dan menekan tombol ""Tolak"", sistem memperbarui status jadwal kerja menjadi -1.",0,0,,,dataset_excel,geprek_resto
+REQ-0036,Sistem menampilkan pesan status yang mengonfirmasi keberhasilan persetujuan jadwal kerja.,0,0,,,dataset_excel,geprek_resto
+REQ-0037,"Pemilik memilih menu View BBM, kemudian sistem menampilkan halaman View BBM.",0,0,,,dataset_excel,geprek_resto
+REQ-0038,"Pemilik memilih data aplikasi BBM, sistem menampilkan dialog yang berisi data detail pada aplikasi BBM: Nomor Polisi, Tanggal, Nominal dan Gambar Catatan Pembelian BBM, pemilik memeriksa bukti pembelian.",0,0,,,dataset_excel,geprek_resto
+REQ-0039,"Jika valid, pemilik menekan tombol ""Setuju"", kemudian sistem memperbarui status aplikasi menjadi 1, jika tidak valid, maka pemilik menekan tombol ""Tolak"", sistem memperbarui status aplikasi menjadi -1.",0,0,,,dataset_excel,geprek_resto
+REQ-0040,Sistem menampilkan pesan status untuk proses pembaruan aplikasi BBM.,0,0,,,dataset_excel,geprek_resto
+REQ-0041,"Pemilik memilih menu Realisasi Penggajian, kemudian Sistem menampilkan Data Pengajuan Penggajian.",0,0,,,dataset_excel,geprek_resto
+REQ-0042,"Jika proposal Penggajian valid, Pemilik memilih tombol ""Setujui"", dan Sistem mengubah status proposal menjadi ""1"".",0,0,,,dataset_excel,geprek_resto
+REQ-0043,"Jika tidak valid, Pemilik menekan tombol ""Tolak"", dan Sistem memperbarui status proposal ke -1.",0,0,,,dataset_excel,geprek_resto
+REQ-0044,"Sistem menampilkan pesan ""Proses Persetujuan Penggajian Berhasil"", lalu Pemilik menekan tombol ""OK"".",0,0,,,dataset_excel,geprek_resto
+REQ-0046,"Admin kantor memilih menu Tagihan, kemudian sistem menampilkan semua tagihan yang belum dibayar.",0,0,,,dataset_excel,geprek_resto
+REQ-0047,"Admin kantor memilih tagihan yang akan dibayar, kemudian sistem menampilkan detail tagihan yang akan dibayar.",0,0,,,dataset_excel,geprek_resto
+REQ-0048,"Admin kantor menekan tombol ""Cetak"", kemudian sistem mencetak data tagihan yang akan dibayarkan yang berisi informasi sebagai berikut: ID pesanan, pemasok, alamat pemasok, nomor rekening, jumlah nominal dan nomor telepon pemasok, kemudian sistem mengubah status tagihan menjadi 1.",0,0,,,dataset_excel,geprek_resto
+REQ-0049,"Karyawan menekan tombol ""LH"" (Laporan Harian), kemudian sistem membaca transaksi penjualan hari ini dan menampilkannya di layar LCD dalam bentuk ringkasan.",0,0,,,dataset_excel,geprek_resto
+REQ-0050,"Karyawan menekan tombol ""Cetak"", kemudian sistem meminta input berupa nilai moneter yang ada.",0,0,,,dataset_excel,geprek_resto
+REQ-0051,"Karyawan kemudian memasukkan jumlah nominal, kemudian karyawan menekan tombol ""Simpan"".",0,0,,,dataset_excel,geprek_resto
+REQ-0052,Sistem mencetak laporan penjualan hari ini bersama dengan tanda terima kas di laci mesin kasir.,0,0,,,dataset_excel,geprek_resto
+REQ-0053,"Karyawan memilih menu Update Stok Ayam, kemudian sistem menampilkan Formulir Update Stok Ayam.",0,0,,,dataset_excel,geprek_resto
+REQ-0054,"Karyawan memilih Perbarui Pergeseran Stok, lalu memasukkan jumlah ayam saat ini.",0,0,,,dataset_excel,geprek_resto
+REQ-0055,"Jika karyawan menekan tombol ""Simpan"", sistem menyimpan data stok yang diperbarui ke tabel Persediaan_Ayam, kemudian menampilkan status proses penyimpanan.",0,0,,,dataset_excel,geprek_resto
+REQ-0056,"Pemilik memilih menu Lihat Layanan, lalu sistem menampilkan halaman Lihat Layanan.",0,0,,,dataset_excel,geprek_resto
+REQ-0057,Pemilik memilih layanan yang diminta oleh pengemudi.,0,0,,,dataset_excel,geprek_resto
+REQ-0058,Sistem kemudian menampilkan detail riwayat layanan.,0,0,,,dataset_excel,geprek_resto
+REQ-0059,"Pemilik menyetujui dengan menekan tombol ""Setuju"", kemudian sistem mengubah status aplikasi menjadi 1, dan kemudian sistem menampilkan hasil proses pembaruan status aplikasi, ""Proses selesai"".",0,0,,,dataset_excel,geprek_resto
+REQ-0060,"Admin memilih menu Buat Jadwal, dan sistem menampilkan halaman Buat Jadwal.",0,0,,,dataset_excel,geprek_resto
+REQ-0061,"Admin memilih tanggal dan shift, kemudian sistem menampilkan data karyawan untuk hari yang sesuai dengan tanggal dan shift yang dipilih.",0,0,,,dataset_excel,geprek_resto
+REQ-0062,Admin memperbarui data karyawan dengan menghapus nama karyawan dan menggantinya dengan nama lain.,0,0,,,dataset_excel,geprek_resto
+REQ-0063,"Jika admin menekan tombol simpan untuk menyimpan perubahan data, sistem menyimpan data jadwal karyawan di tabel JadwalEryawanOutlet.",0,0,,,dataset_excel,geprek_resto
+REQ-0064,Sistem menampilkan pesan status yang mengonfirmasi penyimpanan data jadwal karyawan.,0,0,,,dataset_excel,geprek_resto
+REQ-0065,"Admin Gudang memilih tombol ""IP"" (Item Pickup), kemudian Sistem menampilkan menu pemilihan item.",0,0,,,dataset_excel,geprek_resto
+REQ-0066,"Admin Gudang memilih menu Tepung, kemudian Sistem meminta masukan jumlah tepung dalam kg.",0,0,,,dataset_excel,geprek_resto
+REQ-0067,"Admin Gudang memasukkan jumlah tepung yang diambil, dan kemudian Jika Admin Gudang menekan tombol ""Simpan"", Sistem menyimpan data stok keluar, Sistem mengirimkan data ke server.",0,0,,,dataset_excel,geprek_resto
+REQ-0068,"Admin Gudang memilih tombol ""IP"" (Item Pickup), dan kemudian Sistem menampilkan menu pemilihan item.",0,0,,,dataset_excel,geprek_resto
+REQ-0069,"Admin Gudang memilih menu Minyak Goreng, kemudian Sistem meminta input jumlah tepung dalam kg.",0,0,,,dataset_excel,geprek_resto
+REQ-0070,"Admin Gudang memasukkan jumlah minyak goreng yang akan diambil, kemudian Admin Gudang menekan tombol ""Simpan"", dan kemudian Sistem menyimpan data stok keluar, Sistem mengirimkan data ke server.",0,0,,,dataset_excel,geprek_resto
+REQ-0071,"Admin Dapur menekan tombol ""Packing"", lalu Sistem menampilkan halaman Packing.",0,0,,,dataset_excel,geprek_resto
+REQ-0072,"Admin Dapur memasukkan ID outlet, lalu Sistem menampilkan informasi outlet.",0,0,,,dataset_excel,geprek_resto
+REQ-0073,"Admin memasukkan jumlah ayam: ekonomis, pas, dan jumbo.",0,0,,,dataset_excel,geprek_resto
+REQ-0074,"Kemudian, jika Admin menekan tombol ""Simpan"", Sistem menyimpan data kemasan ayam, dan Sistem mengirimkan data ke server.",0,0,,,dataset_excel,geprek_resto
+REQ-0075,"Admin Gudang memilih menu Ayam, lalu Sistem meminta masukan jumlah Daging Ayam dalam kemasan.",0,0,,,dataset_excel,geprek_resto
+REQ-0076,Admin Gudang memasukkan jumlah Daging Ayam yang diambil.,0,0,,,dataset_excel,geprek_resto
+REQ-0077,"Jika Admin Gudang menekan tombol ""Simpan"", maka Sistem menyimpan data stok keluar, maka Sistem mengirimkan data ke server.",0,0,,,dataset_excel,geprek_resto
+REQ-0078,"Pemilik memilih menu Pemantauan Kehadiran, kemudian sistem menampilkan ringkasan data kehadiran karyawan untuk bulan berjalan.",0,0,,,dataset_excel,geprek_resto
+REQ-0079,"Pemilik memilih tombol detail untuk menampilkan data kehadiran karyawan yang terperinci, kemudian sistem menampilkan data kehadiran karyawan yang terperinci dalam bentuk tabel.",0,0,,,dataset_excel,geprek_resto
+REQ-0080,"Pemilik memilih satu atau lebih data karyawan yang perlu diberikan pesan khusus, kemudian sistem menampilkan dialog untuk meminta pengguna memasukkan pesan, lalu pemilik memasukkan pesan dan menekan tombol ""Kirim"", kemudian sistem menyimpan data pesan dan mengubah status catatan status kehadiran karyawan.",1,0,,khusus,dataset_excel,geprek_resto
+REQ-0081,"Admin Office memilih menu Manajemen Pengguna, lalu Sistem menampilkan daftar Pengguna dalam format tabel.",0,0,,,dataset_excel,geprek_resto
+REQ-0082,"Admin Office memilih tombol ""Tambah"", Sistem menampilkan dialog yang berisi formulir untuk ""Nama Lengkap"", ""Nama Pengguna"", ""email"".",0,0,,,dataset_excel,geprek_resto
+REQ-0083,"Office Admin memasukkan data Nama Lengkap, Nama Pengguna dan Email yang akan ditambahkan, dan Admin menekan tombol ""Simpan"", kemudian Sistem memeriksa pengguna baru yang telah dimasukkan.",0,0,,,dataset_excel,geprek_resto
+REQ-0084,"Jika pengguna tidak ada, Sistem memasukkan data Pengguna baru ke dalam Tabel Pengguna, dan jika pengguna sudah ada, Sistem menampilkan pesan ""Data Pengguna Sudah Ada"", maka Sistem menampilkan status penyimpanan data pengguna baru.",0,0,,,dataset_excel,geprek_resto
+REQ-0086,"Karyawan dapat memilih persediaan lain (langkah 3) atau memilih Menu ""0"" untuk menyelesaikan, dan kemudian Sistem menyimpan data permintaan persediaan.",0,0,,,dataset_excel,geprek_resto
+REQ-0087,"Pemilik memilih menu View PO, kemudian Sistem menampilkan semua data PO untuk bulan berjalan.",0,0,,,dataset_excel,geprek_resto
+REQ-0088,"Pemilik memilih filter Pengiriman PO, lalu Sistem melakukan kueri untuk mencari semua data PO untuk bulan ini dengan status = 0, dan Sistem menampilkan hasil pencarian ke halaman tampilan PO dalam format tabel.",0,0,,,dataset_excel,geprek_resto
+REQ-0089,"Pemilik memilih data PO untuk menampilkan detail PO, lalu Sistem menampilkan detail PO di halaman Detail PO.",0,0,,,dataset_excel,geprek_resto
+REQ-0090,"Jika Pemilik setuju, Oqner menekan tombol ""SETUJU"", kemudian sistem mengubah status PO menjadi 1, dan jika Pemilik tidak menyetujui pengajuan PO, maka Pemilik menekan tombol ""REJECT"".",0,0,,,dataset_excel,geprek_resto
+REQ-0091,"Sistem menampilkan kotak dialog untuk meminta masukan pengguna mengenai catatan penolakan pengajuan PO, kemudian Pemilik memasukkan alasan penolakan.",0,0,,,dataset_excel,geprek_resto
+REQ-0092,"Pemilik menekan tombol simpan, lalu sistem menyimpan alasan penolakan, dan mengubah status PO menjadi -1, dan sistem menampilkan pesan status mengenai hasil penyimpanan.",0,0,,,dataset_excel,geprek_resto
+REQ-0093,"Pemilik memilih menu Penilaian Karyawan, kemudian Sistem menampilkan halaman penilaian karyawan yang berisi tabel Karyawan beserta draf titik penilaian berdasarkan: pergantian, disiplin dan dukungan.",0,0,,,dataset_excel,geprek_resto
+REQ-0094,"Pemilik dapat membenarkan penilaian yang ada dengan memilih nama karyawan dengan menekan tombol ""Ubah"", kemudian Sistem menampilkan detail penilaian karyawan.",0,0,,,dataset_excel,geprek_resto
+REQ-0095,"Pemilik dapat menyesuaikan nilai, kemudian Pemilik menekan tombol simpan, kemudian Sistem menyimpan data penilaian, dan Sistem mengarahkan tampilan ke halaman Penilaian Karyawan.",0,0,,,dataset_excel,geprek_resto
+REQ-0096,"Pemilik dapat memilih satu per satu atau dapat memilih semua karyawan, kemudian Pemilik menekan tombol ""Setuju"" untuk menyetujui penilaian karyawan, kemudian Sistem mengubah status Penilaian Karyawan menjadi 1.",0,0,,,dataset_excel,geprek_resto
+REQ-0097,"Admin Gudang memilih menu Tanda Terima Ayam, kemudian Sistem Gudang menampilkan Formulir Tanda Terima Ayam.",0,0,,,dataset_excel,geprek_resto
+REQ-0098,"Admin Gudang memasukkan ID Pengiriman Ayam, Admin Gudang memasukkan tanggal pengiriman dan tanggal penerimaan ayam, Admin Gudang memasukkan jumlah Ayam yang diterima, jika Admin Gudang menekan tombol ""Simpan"", Sistem menyimpan data struk ayam ke dalam tabel Chicken_Receipt, maka Sistem menampilkan status penyimpanan data, Sistem mencetak label tanda terima Ayam.",0,0,,,dataset_excel,geprek_resto
+REQ-0100,"Karyawan membuka Aplikasi Kehadiran, kemudian Sistem menampilkan halaman kehadiran awal.",0,0,,,dataset_excel,geprek_resto
+REQ-0101,"Karyawan memilih menu Check In, kemudian Sistem menampilkan halaman Check In.",0,0,,,dataset_excel,geprek_resto
+REQ-0102,"Karyawan menekan tombol Scan Barcode, kemudian Sistem membaca Outlet Barcode, kemudian Sistem mencatat tanggal dan waktu saat ini.",0,0,,,dataset_excel,geprek_resto
+REQ-0103,"Karyawan menekan tombol ""Outlet Photo"", lalu Sistem membuka aplikasi kamera.",0,0,,,dataset_excel,geprek_resto
+REQ-0104,"Karyawan mengambil gambar outlet, jika Karyawan menekan tombol ""Simpan"", maka Sistem menyimpan data check-in karyawan.",0,0,,,dataset_excel,geprek_resto
+REQ-0105,"Karyawan memilih menu Check Out, kemudian Sistem menampilkan halaman Check Out.",0,0,,,dataset_excel,geprek_resto
+REQ-0106,"Jika Karyawan menekan tombol Pindai Barcode, Sistem membaca Outlet Barcode, maka Sistem mencatat tanggal dan waktu saat ini.",0,0,,,dataset_excel,geprek_resto
+REQ-0107,"Jika Karyawan menekan tombol ""Outlet Photo"", Sistem membuka aplikasi kamera, kemudian Karyawan mengambil gambar outlet, kemudian Sistem menampilkan formulir entri Stok Ayam dan Pergantian.",0,0,,,dataset_excel,geprek_resto
+REQ-0108,"Karyawan memasukkan stok ayam dan omset penjualan terbaru, dan Karyawan menekan tombol ""Simpan"", kemudian Sistem menyimpan data check-out karyawan.",1,0,,terbaru,dataset_excel,geprek_resto
+REQ-0109,"Proses pengajuan perwalian dimulai ketika mahasiswa masuk ke sistem akademik dan membuka menu Perwalian untuk meninjau informasi akademik yang disediakan sistem, seperti IPS semester terakhir, IPK kumulatif, jumlah SKS yang telah ditempuh, serta daftar mata kuliah yang dibuka pada semester berjalan.",0,0,,,dataset_excel,academic_system
+REQ-0110,"Dengan informasi tersebut, mahasiswa mulai menyusun rencana studi dengan memilih mata kuliah yang ingin diambil.",0,0,,,dataset_excel,academic_system
+REQ-0111,"Saat mahasiswa menambahkan mata kuliah ke dalam KRS, sistem melakukan pengecekan otomatis terkait prasyarat mata kuliah, batas maksimal SKS yang boleh diambil berdasarkan IPS, serta potensi benturan aturan akademik lainnya.",1,0,,lainnya,dataset_excel,academic_system
+REQ-0112,"Jika terdapat pelanggaran, maka mahasiswa menerima peringatan dan harus melakukan penyesuaian hingga rencana studi dinyatakan valid oleh sistem.",0,0,,,dataset_excel,academic_system
+REQ-0113,"Setelah itu, mahasiswa mengisi catatan pra-perwalian atau refleksi singkat jika diwajibkan oleh program studi sebagai bagian dari proses konsultasi.",1,0,,singkat,dataset_excel,academic_system
+REQ-0114,"Ketika seluruh data telah lengkap, mahasiswa menekan tombol Ajukan KRS, dan sistem menyimpan pengajuan tersebut, mengubah statusnya menjadi “Menunggu Persetujuan Dosen Wali,” serta memberi tanda bahwa mahasiswa telah memasuki fase peninjauan.",1,0,,lengkap,dataset_excel,academic_system
+REQ-0115,"Pada sisi dosen wali, proses dimulai ketika sistem mengirimkan notifikasi bahwa ada mahasiswa yang telah mengajukan rencana studi untuk ditinjau.",0,0,,,dataset_excel,academic_system
+REQ-0116,Dosen Wali masuk ke sistem dan membuka daftar mahasiswa bimbingan yang menampilkan status terbaru dari setiap pengajuan.,1,0,,terbaru,dataset_excel,academic_system
+REQ-0117,"Ketika dosen wali memilih salah satu mahasiswa, sistem memuat informasi akademik lengkap mulai dari IPK dan IPS terbaru, riwayat nilai tiap mata kuliah, jumlah SKS yang telah ditempuh, hingga daftar mata kuliah yang diajukan dalam KRS.",1,0,,terbaru,dataset_excel,academic_system
+REQ-0118,"Dosen membaca refleksi atau catatan penjelasan dari mahasiswa, jika tersedia, maka dosen memeriksa apakah rencana studi tersebut sesuai dengan kemampuan akademik, progres studi, serta ketentuan kurikulum.",0,0,,,dataset_excel,academic_system
+REQ-0119,"Jika diperlukan, dosen memberikan komentar atau catatan sebagai bentuk arahan akademik.",0,0,,,dataset_excel,academic_system
+REQ-0120,"Setelah proses peninjauan selesai, dosen menentukan keputusan dengan memilih salah satu opsi: menyetujui rencana studi, meminta revisi tertentu, atau menolak pengajuan secara keseluruhan.",0,0,,,dataset_excel,academic_system
+REQ-0121,"Keputusan ini kemudian direkam dalam sistem, status perwalian diperbarui, dan mahasiswa secara otomatis menerima notifikasi mengenai hasil penilaian dosen wali beserta arahan yang perlu ditindaklanjuti.",0,0,,,dataset_excel,academic_system
+REQ-0122,"Admin masuk ke sistem dan membuka dashboard monitoring yang menyajikan informasi lengkap mengenai status perwalian seluruh mahasiswa, mulai dari mahasiswa yang sudah mengajukan, mahasiswa yang masih menunggu penilaian dosen, mahasiswa yang telah disetujui, dan mahasiswa yang belum memulai proses sama sekali.",0,0,,,dataset_excel,academic_system
+REQ-0123,"Dashboard dapat difilter berdasarkan angkatan, kelas, konsentrasi, atau nama dosen wali untuk mempermudah pemantauan.",0,0,,,dataset_excel,academic_system
+REQ-0124,"Jika ditemukan mahasiswa yang belum melakukan perwalian, sistem mendekati batas waktu yang ditetapkan, admin dapat mengirimkan pengingat atau pengumuman secara massal melalui sistem.",1,0,,mendekati batas waktu,dataset_excel,academic_system
+REQ-0125,"Selain itu, admin memiliki kewenangan melakukan koreksi administratif seperti pembaruan data dosen wali atau penyesuaian data akademik jika ditemukan ketidaksesuaian.",0,0,,,dataset_excel,academic_system
+REQ-0126,Admin juga dapat mengekspor laporan perkembangan perwalian dalam bentuk PDF atau Excel untuk digunakan dalam rapat akademik atau dokumentasi program studi.,0,0,,,dataset_excel,academic_system
+REQ-0127,Proses melihat nilai mahasiswa dimulai ketika dosen wali masuk ke dalam sistem akademik dan membuka menu Daftar Mahasiswa Bimbingan.,0,0,,,dataset_excel,academic_system
+REQ-0128,"Setelah memilih salah satu mahasiswa, sistem menampilkan halaman profil akademik yang berisi ringkasan capaian studi mahasiswa, termasuk IPS tiap semester, IPK kumulatif, jumlah SKS yang telah ditempuh, serta riwayat lengkap nilai mata kuliah yang pernah diambil.",0,0,,,dataset_excel,academic_system
+REQ-0129,"Riwayat ini dapat ditampilkan secara terurut per semester, per kategori mata kuliah, atau berdasarkan status lulus/tidak lulus untuk membantu dosen dalam melakukan analisis perkembangan akademik mahasiswa.",0,0,,,dataset_excel,academic_system
+REQ-0130,"Dosen dapat meninjau pola performa mahasiswa dari waktu ke waktu, mengidentifikasi mata kuliah yang mungkin menjadi hambatan, serta memahami kecenderungan kekuatan dan kelemahan mahasiswa.",1,0,,mungkin menjadi hambatan,dataset_excel,academic_system
+REQ-0131,Proses melihat kurikulum dimulai ketika dosen wali mengakses menu Kurikulum Program Studi pada sistem akademik untuk meninjau struktur pembelajaran yang berlaku bagi mahasiswa bimbingannya.,0,0,,,dataset_excel,academic_system
+REQ-0132,"Sistem kemudian menampilkan peta kurikulum lengkap, mulai dari daftar mata kuliah wajib dan pilihan, prasyarat antar mata kuliah, hingga distribusi beban SKS per semester sesuai rencana studi ideal program studi.",0,0,,,dataset_excel,academic_system
+REQ-0133,"Dosen dapat menelusuri detail setiap mata kuliah, termasuk capaian pembelajaran (CPL), deskripsi singkat, dan keterkaitannya dengan jalur atau peminatan tertentu bila tersedia.",1,0,,singkat,dataset_excel,academic_system
+REQ-0134,"Informasi ini membantu dosen memahami konteks akademik mahasiswa, mengevaluasi apakah rencana studi mahasiswa berada pada jalur yang tepat, serta memastikan mahasiswa memenuhi semua persyaratan kurikulum sebelum lulus.",1,0,,yang tepat,dataset_excel,academic_system
+REQ-0135,Proses melihat formulir rencana studi mahasiswa dimulai ketika dosen wali membuka menu Rencana Studi pada sistem akademik untuk memeriksa daftar mata kuliah yang telah dipilih mahasiswa pada semester berjalan.,0,0,,,dataset_excel,academic_system
+REQ-0136,"Sistem kemudian menampilkan seluruh informasi terkait rencana studi tersebut, termasuk daftar mata kuliah yang diprogram, jumlah SKS total, status prasyarat setiap mata kuliah, serta konsistensinya dengan kurikulum dan ketentuan beban studi mahasiswa berdasarkan IP sebelumnya.",0,0,,,dataset_excel,academic_system
+REQ-0137,"Dosen wali dapat meninjau apakah pilihan mata kuliah sudah sesuai dengan jalur akademik mahasiswa, mendeteksi potensi masalah seperti konflik jadwal atau mata kuliah yang tidak memenuhi prasyarat, serta mencatat catatan tambahan bila diperlukan.",0,0,,,dataset_excel,academic_system
+REQ-0138,Proses melihat kelas yang ditawarkan dimulai ketika dosen wali mengakses menu penawaran mata kuliah pada sistem akademik untuk meninjau kelas-kelas yang tersedia pada semester berjalan.,0,0,,,dataset_excel,academic_system
+REQ-0139,"Sistem kemudian menampilkan daftar lengkap mata kuliah beserta setiap kelas yang dibuka, termasuk informasi kode kelas, dosen pengampu, jadwal pertemuan, kapasitas kelas, jumlah mahasiswa yang sudah terdaftar, serta lokasi atau format perkuliahan.",0,0,,,dataset_excel,academic_system
+REQ-0140,"Dosen wali dapat menelusuri detail setiap kelas untuk memastikan kesesuaian pilihan mahasiswa dengan ketersediaan kelas, menghindari konflik jadwal, dan memastikan beban kapasitas tetap memadai.",1,0,,tetap memadai,dataset_excel,academic_system
+REQ-0141,Proses melihat biodata mahasiswa dimulai ketika dosen wali membuka menu Data Mahasiswa pada sistem akademik untuk meninjau informasi identitas dan profil akademik mahasiswa bimbingannya.,0,0,,,dataset_excel,academic_system
+REQ-0142,"Sistem kemudian menampilkan data lengkap seperti nama, NRP, angkatan, program studi, status aktif mahasiswa, serta informasi pribadi lain yang relevan seperti kontak dan data orang tua atau wali.",1,0,,yang relevan; lengkap,dataset_excel,academic_system
+REQ-0143,"Selain itu, sistem juga dapat menampilkan ringkasan riwayat akademik dasar, seperti jumlah SKS yang telah ditempuh atau status perkuliahan terbaru.",1,0,,terbaru,dataset_excel,academic_system
+REQ-0144,Proses membuat pertemuan kelas dimulai ketika dosen membuka menu pengelolaan kelas pada sistem akademik untuk menjadwalkan sesi perkuliahan baru atau menyesuaikan pertemuan yang sudah direncanakan.,0,0,,,dataset_excel,academic_system
+REQ-0145,"Dosen memasukkan detail pertemuan seperti topik atau materi yang akan dibahas, tanggal dan waktu pelaksanaan, metode perkuliahan (tatap muka, hybrid, atau daring), serta lokasi ruang kelas atau tautan konferensi.",0,0,,,dataset_excel,academic_system
+REQ-0146,"Setelah informasi diisi, sistem akan menyimpan data pertemuan tersebut dan menampilkannya dalam kalender kelas agar dapat diakses oleh seluruh mahasiswa yang terdaftar.",0,0,,,dataset_excel,academic_system
+REQ-0147,Proses membuat absen pertemuan kelas dimulai ketika dosen membuka menu pertemuan kelas pada sistem akademik dan memilih sesi perkuliahan yang akan dilaksanakan.,0,0,,,dataset_excel,academic_system
+REQ-0148,"Dosen kemudian memilih opsi untuk membuat absensi, di mana sistem meminta informasi dasar seperti waktu mulai dan durasi absensi.",0,0,,,dataset_excel,academic_system
+REQ-0149,"Setelah data dikonfirmasi, sistem secara otomatis menghasilkan kode absen unik yang dapat dibagikan kepada mahasiswa untuk melakukan presensi mandiri.",0,0,,,dataset_excel,academic_system
+REQ-0150,"Dosen dapat menampilkan atau menyalin kode tersebut untuk diumumkan di kelas, sementara sistem mencatat bahwa absensi telah dibuka untuk pertemuan tersebut.",0,0,,,dataset_excel,academic_system
+REQ-0151,Proses mengisi kehadiran di kelas dimulai ketika mahasiswa menerima atau melihat kode absen yang diumumkan oleh dosen pada saat perkuliahan berlangsung.,0,0,,,dataset_excel,academic_system
+REQ-0152,Mahasiswa kemudian membuka menu Absensi pada sistem akademik dan memilih pertemuan kelas yang sedang berlangsung.,0,0,,,dataset_excel,academic_system
+REQ-0153,"Sistem meminta mahasiswa memasukkan kode absen yang diberikan dosen, dan setelah kode dimasukkan dengan benar, sistem mencatat status kehadiran mahasiswa untuk pertemuan tersebut.",0,0,,,dataset_excel,academic_system
+REQ-0154,"Jika absensi masih dalam periode yang diperbolehkan, sistem menampilkan konfirmasi bahwa kehadiran telah berhasil direkam.",0,0,,,dataset_excel,academic_system
+REQ-0155,Proses update absen mahasiswa dimulai ketika dosen membuka menu absensi pada sistem akademik dan memilih pertemuan kelas yang ingin diperbarui.,0,0,,,dataset_excel,academic_system
+REQ-0156,Sistem kemudian menampilkan daftar mahasiswa lengkap beserta status kehadiran yang sebelumnya terekam melalui kode absen.,0,0,,,dataset_excel,academic_system
+REQ-0157,"Dosen dapat meninjau setiap entri dan melakukan koreksi bila terjadi kesalahan, misalnya mengubah status alpa menjadi hadir bagi mahasiswa yang mengikuti kelas tetapi terlambat mengisi kode, atau memberi status izin berdasarkan bukti yang diterima.",0,0,,,dataset_excel,academic_system
+REQ-0158,"Setelah penyesuaian dilakukan, dosen menyimpan perubahan tersebut, dan sistem langsung memperbarui rekap kehadiran pertemuan tersebut.",0,0,,,dataset_excel,academic_system
+REQ-0159,Proses display absen mahasiswa dimulai ketika dosen membuka menu absensi pada sistem akademik dan memilih pertemuan kelas atau mata kuliah tertentu yang ingin ditinjau.,0,0,,,dataset_excel,academic_system
+REQ-0160,"Setelah dipilih, sistem menampilkan daftar lengkap mahasiswa yang terdaftar di kelas tersebut beserta status kehadiran masing-masing, termasuk hadir, izin, dan alpa, serta waktu pengisian absensi jika menggunakan kode absen.",0,0,,,dataset_excel,academic_system
+REQ-0161,"Dosen dapat meninjau informasi ini untuk mengetahui tingkat kehadiran mahasiswa secara real time maupun historis, serta mengevaluasi pola kehadiran selama beberapa pertemuan.",1,0,,beberapa,dataset_excel,academic_system
+REQ-0162,Proses upload nilai mata kuliah dimulai ketika dosen membuka menu penilaian pada sistem akademik dan memilih mata kuliah yang sedang diampu pada semester tersebut.,0,0,,,dataset_excel,academic_system
+REQ-0163,"Sistem kemudian menampilkan halaman unggah nilai yang mencakup seluruh komponen penilaian mata kuliah, seperti tugas, kuis, praktik, UTS, UAS, dan komponen lain yang ditetapkan dalam kontrak kuliah.",0,0,,,dataset_excel,academic_system
+REQ-0164,Dosen dapat memasukkan nilai secara manual pada setiap kolom mahasiswa atau mengunggah file nilai dalam format yang sudah ditentukan sistem.,0,0,,,dataset_excel,academic_system
+REQ-0165,"Setelah nilai dimasukkan, sistem melakukan pengecekan otomatis untuk memastikan tidak ada data yang kosong, nilai berada pada batas yang valid, dan seluruh mahasiswa yang terdaftar telah memperoleh penilaian.",0,0,,,dataset_excel,academic_system
+REQ-0166,"Jika sudah benar, dosen menyimpan dan mengonfirmasi unggahan nilai, sehingga sistem memperbarui rekap nilai mata kuliah dan menjadikannya tersedia untuk pengecekan mahasiswa maupun administrasi akademik.",0,0,,,dataset_excel,academic_system
+REQ-0167,Proses perbaikan nilai mata kuliah per mahasiswa dimulai ketika dosen membuka menu penilaian pada sistem akademik dan memilih mata kuliah yang ingin diperbaiki nilainya.,0,0,,,dataset_excel,academic_system
+REQ-0168,"Dosen kemudian mencari dan memilih mahasiswa tertentu yang nilai komponennya perlu diralat, baik karena kesalahan input, penyesuaian setelah verifikasi tugas, atau pertimbangan akademik lainnya.",1,0,,lainnya,dataset_excel,academic_system
+REQ-0169,Sistem menampilkan detail nilai mahasiswa tersebut beserta seluruh komponen penilaian yang berlaku.,0,0,,,dataset_excel,academic_system
+REQ-0170,"Dosen dapat memperbarui nilai pada komponen yang diperlukan, kemudian sistem melakukan validasi otomatis untuk memastikan perubahan masih sesuai aturan penilaian.",1,0,,yang diperlukan,dataset_excel,academic_system
+REQ-0171,"Setelah ralat disimpan dan dikonfirmasi, sistem memperbarui rekap nilai mata kuliah serta menandai bahwa nilai mahasiswa tersebut telah mengalami revisi.",0,0,,,dataset_excel,academic_system
+REQ-0172,Proses setup dosen pengampu mata kuliah dimulai ketika Kepala Program Studi membuka menu pengaturan penawaran mata kuliah pada sistem akademik untuk menetapkan dosen yang akan mengampu perkuliahan pada semester tertentu.,0,0,,,dataset_excel,academic_system
+REQ-0173,"Kaprodi meninjau daftar mata kuliah yang ditawarkan beserta kebutuhan kelasnya, kemudian sistem menampilkan daftar dosen beserta informasi pendukung seperti bidang keahlian, beban mengajar yang sudah terisi, serta ketersediaan pada jadwal semester tersebut.",0,0,,,dataset_excel,academic_system
+REQ-0174,"Kaprodi kemudian memilih dosen yang paling sesuai untuk mengampu setiap mata kuliah, dapat menetapkan lebih dari satu dosen jika diperlukan.",1,0,,paling sesuai,dataset_excel,academic_system
+REQ-0175,"Setelah keputusan ditetapkan, Kaprodi menyimpan pengaturan tersebut sehingga sistem memperbarui data penawaran kelas dan secara otomatis menghubungkan dosen dengan mata kuliah yang telah ditetapkan.",0,0,,,dataset_excel,academic_system
+REQ-0176,Proses setup mata kuliah ditawarkan dimulai ketika Kaprodi membuka menu pengelolaan kurikulum atau penawaran mata kuliah pada sistem akademik untuk menentukan daftar mata kuliah yang akan dibuka pada semester berjalan.,0,0,,,dataset_excel,academic_system
+REQ-0177,"Kaprodi meninjau struktur kurikulum, kebutuhan beban studi mahasiswa per angkatan, serta evaluasi akademik semester sebelumnya untuk memastikan mata kuliah yang ditawarkan relevan dan sesuai kebutuhan.",1,0,,relevan; sesuai kebutuhan,dataset_excel,academic_system
+REQ-0178,"Sistem kemudian menampilkan daftar seluruh mata kuliah dalam kurikulum beserta informasi prasyarat, jumlah SKS, dan histori penawaran.",0,0,,,dataset_excel,academic_system
+REQ-0179,"Kaprodi memilih mata kuliah yang akan dibuka, menentukan jumlah kelas per mata kuliah jika diperlukan, serta menetapkan status penawaran untuk masing-masing.",0,0,,,dataset_excel,academic_system
+REQ-0180,"Setelah konfigurasi disimpan, sistem memperbarui daftar mata kuliah yang tersedia bagi mahasiswa pada periode penyusunan rencana studi.",0,0,,,dataset_excel,academic_system
+REQ-0181,Proses setup kelas mata kuliah dimulai ketika Kaprodi membuka menu pengelolaan penawaran mata kuliah pada sistem akademik untuk menentukan jumlah dan pengaturan kelas yang akan dibuka pada setiap mata kuliah di semester berjalan.,0,0,,,dataset_excel,academic_system
+REQ-0182,"Setelah memilih mata kuliah tertentu, sistem menampilkan informasi terkait kebutuhan mahasiswa, histori jumlah kelas, kapasitas kelas ideal, serta ketersediaan dosen pengampu.",0,0,,,dataset_excel,academic_system
+REQ-0183,"Kaprodi menetapkan jumlah kelas yang akan dibuka, menentukan kapasitas maksimal setiap kelas, serta mengatur atribut tambahan seperti mode perkuliahan (luring, daring, atau hybrid) dan jadwal awal jika diperlukan.",0,0,,,dataset_excel,academic_system
+REQ-0184,"Setelah konfigurasi disimpan, sistem memperbarui daftar penawaran kelas sehingga dapat digunakan pada proses penetapan dosen pengampu dan penyusunan rencana studi mahasiswa.",0,0,,,dataset_excel,academic_system
+REQ-0185,"Proses setup kurikulum dimulai ketika Kaprodi membuka menu pengelolaan kurikulum pada sistem akademik untuk meninjau, memperbarui, atau menetapkan struktur kurikulum program studi.",0,0,,,dataset_excel,academic_system
+REQ-0186,"Kaprodi meninjau daftar mata kuliah yang telah ada beserta informasi pendukung seperti jumlah SKS, kategori mata kuliah (wajib/pilihan), prasyarat, capaian pembelajaran (CPL), serta urutan semester yang direkomendasikan.",0,0,,,dataset_excel,academic_system
+REQ-0187,Sistem menampilkan kurikulum aktif maupun draft kurikulum baru jika sedang dilakukan revisi.,0,0,,,dataset_excel,academic_system
+REQ-0188,"Kaprodi dapat menambahkan mata kuliah baru, menghapus mata kuliah yang sudah tidak relevan, memperbarui bobot SKS, atau menyesuaikan keterkaitan antar mata kuliah agar selaras dengan kebutuhan kompetensi lulusan.",1,0,,tidak relevan; selaras dengan kebutuhan,dataset_excel,academic_system
+REQ-0189,"Setelah seluruh perubahan ditetapkan, Kaprodi menyimpan konfigurasi, dan sistem memperbarui kurikulum program studi sehingga dapat digunakan pada proses penawaran mata kuliah, penyusunan rencana studi, dan evaluasi capaian pembelajaran.",0,0,,,dataset_excel,academic_system
+REQ-0190,Proses memproses cuti mahasiswa dimulai ketika Admin Prodi menerima pengajuan cuti dari mahasiswa melalui sistem akademik atau berkas fisik yang kemudian diunggah ke sistem.,0,0,,,dataset_excel,academic_system
+REQ-0191,Admin membuka menu layanan akademik dan memilih fitur pengajuan cuti untuk melihat daftar permohonan yang masuk beserta dokumen pendukungnya.,0,0,,,dataset_excel,academic_system
+REQ-0192,"Sistem menampilkan informasi mahasiswa, alasan cuti, riwayat akademik, serta validitas syarat cuti seperti jumlah semester aktif dan status administrasi.",0,0,,,dataset_excel,academic_system
+REQ-0193,Admin Prodi memverifikasi kelengkapan berkas dan memastikan bahwa mahasiswa memenuhi ketentuan cuti yang berlaku.,0,0,,,dataset_excel,academic_system
+REQ-0194,"Jika permohonan layak disetujui, Admin mencatat persetujuan dan sistem secara otomatis mengubah status akademik mahasiswa menjadi “Cuti” untuk semester terkait.",0,0,,,dataset_excel,academic_system
+REQ-0195,"Jika tidak memenuhi syarat, Admin dapat menolak permohonan disertai catatan alasan penolakan.",0,0,,,dataset_excel,academic_system
+REQ-0196,Proses mencetak transkrip nilai dimulai ketika Admin Prodi membuka menu layanan akademik pada sistem dan memilih fitur pencetakan transkrip nilai.,0,0,,,dataset_excel,academic_system
+REQ-0197,"Admin mencari mahasiswa yang membutuhkan transkrip dengan memasukkan NIM atau nama, kemudian sistem menampilkan data akademik mahasiswa tersebut, termasuk daftar mata kuliah yang telah ditempuh, nilai akhir, SKS, dan IPK.",0,0,,,dataset_excel,academic_system
+REQ-0198,Admin meninjau kelengkapan dan konsistensi data untuk memastikan tidak ada nilai yang belum masuk atau status mata kuliah yang bermasalah.,0,0,,,dataset_excel,academic_system
+REQ-0199,"Setelah verifikasi selesai, Admin memilih opsi cetak, dan sistem menghasilkan transkrip resmi dalam format digital atau siap cetak, lengkap dengan template standar institusi, tanda tangan pejabat terkait, serta nomor dokumen.",0,0,,,dataset_excel,academic_system
+REQ-0200,Admin kemudian mencetak atau mengunduh transkrip tersebut untuk keperluan administrasi mahasiswa.,0,0,,,dataset_excel,academic_system
+REQ-0201,Proses mencetak nilai semester dimulai ketika Admin Prodi membuka menu layanan akademik pada sistem dan memilih fitur pencetakan nilai per semester.,0,0,,,dataset_excel,academic_system
+REQ-0202,"Admin kemudian mencari mahasiswa yang membutuhkan dokumen tersebut dengan memasukkan NIM atau nama, lalu memilih semester tertentu yang ingin dicetak.",0,0,,,dataset_excel,academic_system
+REQ-0203,"Sistem menampilkan rangkuman nilai mahasiswa pada semester tersebut, termasuk daftar mata kuliah yang diambil, jumlah SKS, nilai akhir, serta perhitungan IPS.",0,0,,,dataset_excel,academic_system
+REQ-0204,Admin meninjau informasi tersebut untuk memastikan seluruh nilai telah lengkap dan tidak ada data yang tertinggal atau bertentangan.,0,0,,,dataset_excel,academic_system
+REQ-0205,"Setelah verifikasi selesai, Admin memilih opsi cetak, dan sistem menghasilkan dokumen nilai semester dalam format resmi institusi yang dapat diunduh atau dicetak.",0,0,,,dataset_excel,academic_system
+REQ-0206,Proses membuat semester baru dimulai ketika Kaprodi membuka menu manajemen akademik pada sistem untuk mengatur parameter semester baru yang akan digunakan dalam seluruh aktivitas akademik.,0,0,,,dataset_excel,academic_system
+REQ-0207,"Kaprodi menentukan tahun akademik, kode semester, tanggal mulai dan berakhirnya perkuliahan, serta periode penting seperti jadwal KRS, revisi KRS, UTS, UAS, dan batas akhir pengisian nilai.",0,0,,,dataset_excel,academic_system
+REQ-0208,Sistem menampilkan pengaturan semester sebelumnya sebagai referensi agar Kaprodi dapat menyesuaikan jadwal dengan kebutuhan program studi dan kalender akademik institusi.,0,0,,,dataset_excel,academic_system
+REQ-0209,"Setelah semua detail ditentukan, Kaprodi menyimpan konfigurasi tersebut sehingga sistem mengaktifkan semester baru dan menjadikannya dasar bagi proses lain seperti penawaran mata kuliah, penyusunan rencana studi, dan pengelolaan kegiatan akademik.",0,0,,,dataset_excel,academic_system
+REQ-0210,"User interface nasabah harus intuitif, seperti bahwa 99% dari nasabah yang baru menggunakan ATM dapat menyelesaikan transaksi perbankannya tanpa bantuan orang lain.",1,0,,intuitif,skpl_pdf,skpl_01_atm
+REQ-0211,Nasabah akan diminta untuk memasukkan kartu ATM.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0212,Ini akan menjadi tampilan default pada saat mesin ATM tidak digunakan.,0,1,rujukan,ini,skpl_pdf,skpl_01_atm
+REQ-0213-1,Validasi kartu ATM dilakukan untuk memvalidasi waktu kadaluarsa kartu ATM.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0214-1,"Jika kartu ATM yang dimasukkan ternyata kadaluarsa, maka akan muncul pesan ‘kartu tidak dapat digunakan karena kadaluarsa dan nasabah diminta untuk menghubungi pihak Bank’.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0214-2,Validasi kartu yang tidak terdaftar dalam list hilang atau dicuri.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0215,"Jika kartu ATM tersebut telah dilaporkan hilang, maka akan muncul pesan ‘kartu tidak dapat digunakan karena telah dilaporkan hilang’.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0216-1,"Jika kartu ATM tersebut telah dilaporkan dicuri, maka akan muncul pesan ‘kartu tidak dapat digunakan karena telah dilaporkan dicuri’.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0216-2,Jika tidak lolos validasi kartu ini secara otomatis kartu ATM tidak dapat diambil kembali oleh Nasabah yang bersangkutan.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0218,"Jika kartu cacat, maka akan muncul pesan ‘kartu tidak dapat digunakan karena cacat dan nasabah diharap untuk menghubungi pihak Bank’.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0219-1,Validasi kartu untuk akun yang masih aktif.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0219-2,"Jika tidak, muncul pesan bahwa ‘akun terkunci’.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0219-3,"Untuk kartu ATM yang telah divalidasi, nasabah akan diminta untuk memilih bahasa.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0220,Selain itu akan muncul juga pesan agar nasabah menutup jarinya ketika memasukkan PIN.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0221,Nasabah juga diingatkan untuk tidak memberitahukan PIN kepada orang lain.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0223,"Jika PIN yang dimasukkan tidak cocok, maka system akan meminta nasabah untuk memasukkan kembali PIN yang benar.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0224,"Jika nasabah memasukkan PIN yang salah sebanyak 3 kali berturut-turut pada hari yang sama, maka kartu ATM tersebut tidak dapat dikeluarkan lagi dari mesin ATM.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0225-1,"Setelah validasi kartu ATM dan PIN sukses, Nasabah diminta memilih jenis transaksi perbankan yang diinginkan.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0226,"Setiap menu yang meminta nasabah untuk memasukkan nilai, terdapat opsi salah dan benar.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0227,Jika opsi salah dipilih atau nilai yang dimasukkan salah maka system akan kembali menampilkan menu tersebut.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0228-1,System akan menampilkan informasi saldo nasabah yang bersangkutan.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0229,System akan menampilkan opsi nominal rupiah yang bisa ditarik oleh Nasabah.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0230,"Nominal rupiah yang ditampilkan yaitu Rp. 100.000, Rp. 300.000, Rp. 500.000, Rp. 1.000.000, Rp. 1.250.000, dan Lainnya (nasabah dimungkinkan untuk memasukkan nominal yang diinginkan).",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0231,Apabila nilai yang dimasukan >Rp. 1.250.000 maka system akan memunculkan kembali form input nominal yang ingin ditarik.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0232,"System akan menampilkan bank-bank yang tergabung dengan Sistem ATM ini, dan meminta kepada Nasabah untuk memilih bank yang dituju.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0233,Setelah itu nasabah akan diminta memasukkan nomor rekening yang dituju.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0234,Selanjutnya nasabah juga diminta memasukkan nominal rupiah yang akan ditransfer.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0235,"System kemudian akan mengkonfirmasi nomor rekening, pemilik rekening, dan nominal rupiah yang akan dikirim.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0236,"Jika Nasabah sudah membenarkan data tersebut maka transaksi akan dilakukan, jika tidak system akan kembali meminta memasukkan nomor rekening seperti di atas.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0237-1,System akan menampilkan jenis-jenis pembayaran yang bisa dipilih oleh Nasabah.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0238-1,System meminta nasabah untuk memasukkan nomor pelanggan PLN-nya.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0238-2,"System kemudian akan menampilkan ID pelanggan, Nama Pelanggan, dan jumlah tagihan, serta periode pembayaran.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0239,"Jika nasabah telah mengkonfirm, system akan melakukan pembayaran Listrik/PLN sesuai dengan ID tesebut.",0,1,rujukan,id tesebut,skpl_pdf,skpl_01_atm
+REQ-0240,System meminta nasabah untuk memilih provider yang digunakan.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0241,System kemudian akan meminta nasabah untuk memasukkan nomor teleponnya.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0242,"System kemudian akan menampilkan Nomor telepon pelanggan, Nama Pelanggan, dan jumlah tagihan, serta periode pembayaran.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0243,"Jika nasabah telah mengkonfirm, system akan melakukan pembayaran Telepon/HP sesuai dengan ID tesebut.",0,1,rujukan,id tesebut,skpl_pdf,skpl_01_atm
+REQ-0244,System meminta nasabah untuk memilih jenis kartu kredit yang digunakan.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0245,System kemudian akan meminta nasabah untuk memasukkan nomor kartu kreditnya.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0246,System akan meminta pelanggan untuk memasukkan jumlah pembayarannya.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0247,"System kemudian akan mengkonfirmasi data yang dimasukan dengan menampilkan nomor kartu kredit pelanggan, Nama Pelanggan, dan jumlah tagihan pelanggan.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0248,"Jika nasabah telah mengkonfirm, system akan melakukan pembayaran Kartu Kredit sesuai dengan ID tesebut.",0,1,rujukan,id tesebut,skpl_pdf,skpl_01_atm
+REQ-0249,Jika opsi itu dipilih maka system akan logout dan kartu akan otomatis keluar dari mesin.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0250,"Setiap selesai melakukan transaksi perbankan, jika nasabah memilih opsi ingin melakukan transaksi lainnya, akan kembali ke menu utama.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0251,"Jika tidak, system akan otomatis logout dan kartu akan secara otomatis keluar dari mesin.",0,0,,,skpl_pdf,skpl_01_atm
+REQ-0252,Sistem ini tetap dapat bekerja dalam kondisi cuaca yang buruk sekalipun (misalnya: pada suhu yang terlalu panas atau terlalu dingin).,1,0,,suhu yang terlalu panas atau terlalu dingin,skpl_pdf,skpl_01_atm
+REQ-0253,System ini harus memiliki kecepatan transfer data tinggi.,1,0,,kecepatan transfer data tinggi,skpl_pdf,skpl_01_atm
+REQ-0254,Daftar keluhan harus diarahkan sesuai dengan format yang terdapat pada DOKUMEN3.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0255,Sistem ini bekerja 24 jam tiap hari.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0256,Nasabah disarankan untuk mengubah PIN-nya pada pemakaian pertama.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0257-1,Nasabah diminta untuk tidak memberikan nomor PIN-nya kepada siapapun.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0257-2,Sistem akan otomatis menelan Kartu ATM jika PIN yang dimasukkan salah tiga kali berturut-turut dalam sehari.,0,0,,,skpl_pdf,skpl_01_atm
+REQ-0258-1,"Akan ada pemberitahuan ke system utama, jika uang dan kertas yang digunakan untuk mencatat transaksi dalam mesin ATM habis.",0,1,koordinasi,jika uang dan kertas yang digunakan untuk mencatat transaksi dalam mesin atm habis,skpl_pdf,skpl_01_atm
+REQ-0259,Manajemen Pengguna Sistem memiliki fitur autentikasi untuk membatasi akses pengguna.,0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0260,Level pengguna terbagi menjadi dua yaitu kasir dan manajer.,0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0261,Kasir berperan sebagai admin utama dengan akses penuh untuk mengelola data dan transaksi.,0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0262,Sedangkan manajer hanya memiliki akses untuk melihat data dan laporan.,0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0263,"Pengelolaan Data Supplier Fitur ini memungkinkan pengguna untuk mengelola data supplier mulai dari menambah, mengubah, menghapus dan melihat data.",0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0264,Sistem juga menyediakan fitur pencarian supplier berdasarkan nama atau kode.,0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0265,"Pengelolaan Data Pelanggan Sistem dapat mengelola data pelanggan termasuk penambahan pelanggan baru, perubahan informasi, penghapusan data dan riwayat transaksi.",0,1,koordinasi,penghapusan data dan riwayat transaksi,skpl_pdf,skpl_02_kasir_jersey
+REQ-0266,"Pengelolaan Data Produk Fitur ini memungkinkan pengelolaan katalog produk jersey termasuk penambahan produk, perubahan informasi, penghapusan dan detail produk.",0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0267,Manajemen Stok Sistem menyediakan fungsi pencatatan dan pemantauan stok produk.,0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0268-1,"Sistem menghasilkan berbagai laporan untuk analisis bisnis yang meliputi laporan stok produk, laporan data supplier, grafik dan statistik penjualan, serta laporan laba rugi.",0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0269-1,"Sistem menampilkan ringkasan informasi penting seperti stok produk yang hampir habis, grafik tren penjualan, data supplier dan produk, serta informasi transaksi terbaru.",1,0,,terbaru; hampir habis,skpl_pdf,skpl_02_kasir_jersey
+REQ-0270,Backup dan Restore Data Fitur untuk melakukan backup data secara berkala dan kemampuan memulihkan data jika terjadi kerusakan sistem.,1,0,,secara berkala,skpl_pdf,skpl_02_kasir_jersey
+REQ-0271,Sistem dirancang untuk dapat menangani beberapa pengguna yang mengakses secara bersamaan dengan baik.,1,0,,baik; beberapa,skpl_pdf,skpl_02_kasir_jersey
+REQ-0272,"Dengan fitur-fitur yang lengkap, aplikasi ini bertujuan untuk meningkatkan efisiensi operasional dan memberikan layanan yang lebih baik kepada pelanggan.",1,0,,baik; lengkap,skpl_pdf,skpl_02_kasir_jersey
+REQ-0274,"Pengguna, baik kasir maupun manajer, dapat mengakses aplikasi dengan memasukkan username dan password yang telah terdaftar.",0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0275,"Jika ada kesalahan dalam memasukkan data, sistem akan memberikan pesan yang sesuai untuk membantu pengguna.",1,0,,yang sesuai,skpl_pdf,skpl_02_kasir_jersey
+REQ-0276,"Setelah login, pengguna akan melihat dashboard, yang berfungsi sebagai halaman utama aplikasi.",0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0277,"Di sini, pengguna dapat melihat ringkasan penjualan, grafik kinerja, dan informasi penting lainnya.",1,0,,lainnya,skpl_pdf,skpl_02_kasir_jersey
+REQ-0278,"Total penjualan harian dan grafik analisis tren penjualan ditampilkan dengan jelas, sehingga pengguna bisa mendapatkan gambaran umum tentang kinerja penjualan.",1,0,,dengan jelas,skpl_pdf,skpl_02_kasir_jersey
+REQ-0279,Fitur manajemen supplier memungkinkan pengguna untuk mengelola data supplier yang menyediakan produk.,0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0280,"Pengguna dapat menambah, mengedit, atau menghapus informasi supplier, serta melihat daftar lengkap supplier beserta detailnya.",0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0281,"Di sisi lain, manajemen pelanggan memberikan kemampuan untuk mengelola data pelanggan yang bertransaksi di toko.",0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0282,"Ini termasuk menambah, mengedit, dan menghapus data pelanggan serta menyimpan riwayat transaksi untuk analisis lebih lanjut.",1,1,rujukan,lebih lanjut; ini,skpl_pdf,skpl_02_kasir_jersey
+REQ-0284,"Pengguna dapat mengelola informasi tentang produk yang dijual, termasuk menambah, mengedit, dan menghapus data produk.",0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0285,Informasi detail seperti harga dan stok produk dapat diakses dengan mudah.,1,0,,mudah,skpl_pdf,skpl_02_kasir_jersey
+REQ-0286,Pengguna dapat melihat status stok dan melakukan update jumlah stok saat terjadi penjualan atau saat menerima produk baru.,0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0287,"Aplikasi ini dapat menghasilkan laporan penjualan harian, mingguan, dan bulanan, yang akan membantu pemilik toko dalam menganalisis kinerja bisnis.",0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0288,"Dari segi spesifikasi, aplikasi ini harus mampu melakukan autentikasi pengguna dengan validasi yang tepat.",1,0,,yang tepat,skpl_pdf,skpl_02_kasir_jersey
+REQ-0289,"Selain itu, aplikasi perlu mendukung proses CRUD (Create, Read, Update, Delete) untuk data supplier, pelanggan, produk, dan stok.",0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0290,Aplikasi juga harus dapat menghasilkan laporan penjualan yang mudah diakses oleh pengguna.,1,0,,mudah,skpl_pdf,skpl_02_kasir_jersey
+REQ-0291,"Antarmuka pengguna dirancang agar intuitif dan responsif, sehingga dapat diakses melalui berbagai browser.",1,0,,intuitif,skpl_pdf,skpl_02_kasir_jersey
+REQ-0292,"Untuk kebutuhan non-fungsional, aplikasi harus menjamin keamanan data pengguna dan transaksi.",1,1,koordinasi,menjamin keamanan; keamanan data pengguna dan transaksi,skpl_pdf,skpl_02_kasir_jersey
+REQ-0293,"Kinerja aplikasi juga harus optimal, dengan waktu respons yang cepat, idealnya kurang dari 3 detik.",1,0,,cepat; optimal,skpl_pdf,skpl_02_kasir_jersey
+REQ-0294,"Aplikasi perlu kompatibel dengan berbagai platform, seperti Windows, Linux, dan MacOS, serta dapat diakses melalui browser utama seperti Chrome, Firefox, dan Edge.",0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0295,"Selain itu, aplikasi harus dapat berjalan di server lokal menggunakan XAMPP dan MySQL.",0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0296,Sehingga aplikasi dapat dijalankan di laptop/PC yang memiliki spesifikasi tidak terlalu tinggi.,1,0,,tidak terlalu tinggi,skpl_pdf,skpl_02_kasir_jersey
+REQ-0297,Aplikasi ini hanya bisa dijalankan melalui browser dan hanya efektif menggunakan laptop/PC 2.,0,0,,,skpl_pdf,skpl_02_kasir_jersey
+REQ-0298,Antar muka fitur menarik dan cukup mudah dipelajari oleh pengguna aplikasi 4.,1,0,,menarik; mudah; cukup,skpl_pdf,skpl_02_kasir_jersey
+REQ-0301,"Software ini memungkinkan pendaftaran produk, pencatatan transaksi penjualan dengan berbagai metode pembayaran, pengelolaan stok otomatis, pelaporan penjualan, manajemen pelanggan, penerapan promosi dan diskon, serta keamanan data yang kuat.",1,0,,yang kuat,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0302,"Dengan KasirPro Dani, toko sembako Dani dapat meningkatkan efisiensi operasional, meningkatkan pelayanan pelanggan, dan mengoptimalkan manajemen stok dan keuangan mereka.",1,0,,meningkatkan efisiensi; mengoptimalkan,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0303,"Login Setiap pengguna software akan memiliki akses yang terbatas, dan mereka harus melakukan login menggunakan username dan password yang diberikan.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0304,"Pendaftaran Produk Dalam sistem, Pengguna dapat mendaftarkan semua produk yang dijual, termasuk informasi seperti nama produk, harga, stok, dan kategori produk.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0305,"Transaksi Penjualan Software ini memungkinkan kasir untuk mencatat semua transaksi penjualan, termasuk pemindaian atau input produk, kuantitas, dan metode pembayaran.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0306,Ini membantu dalam perhitungan total belanja pelanggan.,0,1,rujukan,ini,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0307,"Pembayaran Beragam Software ini mendukung berbagai metode pembayaran seperti tunai, kartu kredit, atau 5 transfer digital.",1,0,,beragam,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0308,Ini memudahkan pelanggan untuk melakukan pembayaran sesuai dengan preferensi mereka.,1,1,rujukan,memudahkan; ini,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0309,"Laporan Penjualan Pengguna dapat mengakses laporan penjualan harian, mingguan, atau bulanan.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0310,"Ini akan membantu melacak kinerja toko, termasuk penjualan terbaik, omset, dan profitabilitas.",0,1,rujukan,ini,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0311,"Manajemen Pelanggan KasirPro Dani memungkinkan untuk mencatat informasi pelanggan seperti nama, alamat, dan preferensi pembelian.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0312,Ini membantu memberikan layanan yang lebih baik kepada pelanggan setia 8.,1,1,rujukan,baik; ini,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0313,"Promosi dan Diskon Pengguna dapat menerapkan promosi khusus dan diskon kepada pelanggan, baik secara otomatis maupun manual, untuk meningkatkan daya tarik toko.",1,0,,khusus,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0314,"Keamanan Data Untuk melindungi informasi pelanggan dan data transaksi, software ini memiliki tingkat keamanan yang kuat dan pengelolaan akses yang terbatas.",1,0,,yang kuat,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0315,Dukungan Pelanggan Tersedia dukungan teknis dan pembaruan perangkat lunak secara berkala untuk memastikan operasi toko sembako berjalan dengan baik.,1,1,koordinasi,baik; secara berkala; pembaruan perangkat lunak secara berkala,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0316,"Karyawan Toko Membantu dalam melakukan transaksi penjualan, mengelola stok, dan memberika n pelayanan pelanggan.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0327,"Spesifikasi Pendukung Software Spesifikasi dari software ini adalah sudah menggunakan windows 11 dengan menggunakan MySQL sebagai database servernya dan memiliki fitur seperti login, pendaftaran produk, transaksi penjualan, pengelolaan stok, pembayaran beragam, laporan pelanggan, manajemen penjualan, promosi dan diskon, keamanan data, dan dukungan pelanggan.",1,0,,beragam,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0328,Manajemen Penjualan: Sistem harus memungkinkan pengguna untuk mencatat transaksi penjualan secara elektronik.,0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0329,"Sistem harus dapat menghasilkan catatan penjualan otomatis untuk setiap transaksi, mencakup rincian produk, jumlah, harga, dan total pembayaran.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0330,"Sistem harus mendukung berbagai metode pembayaran, seperti tunai, kartu kredit, dan pembayaran digital.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0331,Manajemen Stok Barang: Sistem harus memungkinkan pengguna untuk mendaftarkan produk yang dijual di toko dan mengelola stoknya.,0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0332,Sistem harus memantau stok barang secara otomatis setiap kali ada penjualan dan memberikan peringatan jika stok mendekati batas minimum.,1,0,,mendekati batas minimum,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0333,Pengguna harus dapat mengupdate stok barang secara manual jika ada perubahan atau penerimaan barang baru.,0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0334,"Pencatatan Otomatis: Sistem harus mencatat transaksi penjualan secara otomatis ke dalam sistem, mengurangi ketergantungan pada pencatatan manual.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0335,"Informasi yang dicatat harus mencakup tanggal dan waktu transaksi, nomor faktur, dan data pembeli jika diperlukan.",1,0,,jika diperlukan,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0336,"Pelaporan Penjualan: Sistem harus dapat menghasilkan laporan penjualan berkala, yang mencakup statistik penjualan, penjualan harian/mingguan/bulanan, dan perbandingan penjualan antar produk.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0337,Laporan-laporan ini harus tersedia dalam format yang mudah dibaca dan dapat diunduh atau dicetak.,1,0,,mudah,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0338,Manajemen Pelanggan: Sistem harus memungkinkan pendaftaran pelanggan dan penyimpanan informasi kontak pelanggan.,0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0339,Data pelanggan harus dapat diakses selama transaksi untuk tujuan pelacakan pembelian atau promosi khusus.,1,0,,khusus,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0340,"Penerapan Promosi dan Diskon: Sistem harus mendukung penerapan promosi, diskon, atau penawaran khusus untuk produk tertentu atau selama periode waktu tertentu.",1,1,koordinasi,khusus; untuk produk tertentu,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0341,Harga dan diskon harus dihitung secara otomatis saat melakukan transaksi penjualan.,0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0342,"Keamanan Data: Sistem harus memiliki lapisan keamanan yang kuat untuk melindungi data pelanggan, data transaksi, dan informasi toko dari akses yang tidak sah.",1,0,,yang kuat,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0343,Pengguna harus memiliki hak akses yang sesuai tergantung pada peran dan tanggung jawab mereka dalam toko.,1,0,,yang sesuai,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0344,Pelatihan Pengguna: 13 Sistem harus memiliki fitur panduan atau bantuan online yang mudah diakses untuk membantu pengguna dalam menggunakan perangkat lunak dengan efisien.,1,0,,efisien; mudah,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0345,Pelatihan singkat harus tersedia untuk mengajarkan pengguna tentang penggunaan dasar sistem dan manajemen stok.,1,1,koordinasi,singkat; penggunaan dasar sistem dan manajemen stok,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0346,"Selain itu, sistem ini akan memberikan kemampuan pelaporan yang diperlukan untuk analisis penjualan dan manajemen stok yang lebih baik.",1,1,koordinasi,baik; yang diperlukan; untuk analisis penjualan dan manajemen stok yang lebih baik; analisis penjualan dan manajemen stok,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0347,Manajemen Penjualan: Pencatatan Transaksi Penjualan: Sistem harus memungkinkan kasir untuk mencatat transaksi penjualan secara elektronik.,0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0348,"Ini termasuk memasukkan detail produk yang dibeli, jumlahnya, serta metode pembayaran yang digunakan.",0,1,rujukan,ini,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0349,Proses ini harus cepat dan efisien untuk mengurangi waktu antrian pelanggan.,1,0,,efisien; cepat,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0350,"Pembuatan Catatan Penjualan Otomatis: Setiap transaksi penjualan harus menghasilkan catatan penjualan otomatis yang mencakup rincian produk, jumlah, harga unit, dan total pembayaran.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0351,Hal ini akan mempermudah pelaporan dan pencatatan keuangan toko.,1,1,rujukan,mempermudah; hal ini,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0352,"Dukungan Metode Pembayaran: Sistem harus mendukung berbagai metode pembayaran, termasuk tunai, kartu kredit, dan pembayaran digital seperti e-wallet.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0353,Kasir harus dapat memproses pembayaran dengan cepat dan akurat.,1,0,,akurat; cepat,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0354,Pendaftaran Produk: Pengguna harus dapat mendaftarkan produk yang dijual di toko ke dalam sistem.,0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0355,Pemantauan Stok Otomatis: Sistem harus secara otomatis mengurangkan stok produk setiap kali ada penjualan.,0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0356,"Ketika stok mendekati batas minimum, sistem harus memberikan peringatan kepada pengguna agar mereka dapat memesan lebih banyak barang.",1,0,,banyak,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0357,"Pembaruan Stok Manual: Pengguna juga harus memiliki opsi untuk mengupdate stok barang secara manual jika ada perubahan, seperti penerimaan barang baru atau penyesuaian stok.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0358,Pencatatan Otomatis: Pencatatan Transaksi Otomatis: Setiap transaksi penjualan harus dicatat secara otomatis oleh sistem.,0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0359,"Ini termasuk mencatat tanggal dan waktu transaksi, nomor faktur, dan informasi pembeli jika relevan.",1,1,rujukan,jika relevan; ini,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0360,Hal ini akan mengurangi ketergantungan pada pencatatan manual.,0,1,rujukan,hal ini,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0361,"Pelaporan Penjualan: Pembuatan Laporan Penjualan: Sistem harus dapat menghasilkan laporan penjualan berkala, seperti laporan harian, mingguan, dan bulanan.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0362,"Laporan ini harus mencakup statistik penjualan, perbandingan penjualan antar produk, dan data penjualan yang relevan.",1,0,,yang relevan,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0363,Tampilan dan Akses Laporan: Laporan-laporan harus tersedia dalam format yang mudah dibaca dan dapat diunduh atau dicetak sesuai kebutuhan.,1,0,,mudah,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0364,Manajer toko harus dapat mengakses laporan-laporan ini untuk analisis.,0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0365,"Manajemen Pelanggan: Pendaftaran Pelanggan: Sistem harus memungkinkan pengguna untuk mendaftarkan pelanggan baru dan menyimpan informasi kontak mereka, seperti nama, alamat, dan nomor telepon.",0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0366,Pencatatan Pembelian Pelanggan: Sistem harus mencatat setiap pembelian yang dilakukan oleh pelanggan dan menghubungkannya dengan informasi pelanggan.,0,0,,,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0367,Ini akan memudahkan pelacakan pembelian dan penerapan promosi khusus.,1,1,rujukan,khusus; ini,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0368,"Penerapan Promosi dan Diskon: Penerapan Promosi: Sistem harus mendukung penerapan promosi, diskon, atau penawaran khusus untuk produk tertentu atau selama periode waktu tertentu.",1,1,koordinasi,khusus; untuk produk tertentu,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0369,"Keamanan Data: Lapisan Keamanan Kuat: Sistem harus memiliki lapisan keamanan yang kuat untuk melindungi data pelanggan, data transaksi, dan informasi toko dari akses yang tidak sah.",1,0,,yang kuat,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0370,Ini mencakup pengaturan hak akses untuk pengguna.,0,1,rujukan,ini,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0371,Pelatihan Pengguna: Panduan Penggunaan Sistem: Sistem harus menyediakan fitur panduan atau bantuan online yang mudah diakses untuk membantu pengguna dalam menggunakan perangkat lunak dengan efisien.,1,0,,efisien; mudah,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0372,Pelatihan Singkat: Pelatihan singkat tentang penggunaan dasar sistem dan manajemen stok harus tersedia untuk memastikan pengguna dapat memanfaatkan perangkat lunak sepenuhnya.,1,1,koordinasi,singkat; penggunaan dasar sistem dan manajemen stok,skpl_pdf,skpl_03_kasirpro_dani
+REQ-0375,Dimana fungsi wisata adalah proses untuk mencari dan menampilkan informasi tempat wisata yang ada di Timor-Leste berdasarkan hasil rating dari pengguna wisata masa lampau.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0376,Fungsi kategori adalah proses untuk mencari dan menampilkan informasi wisata berdasarkan kategori pariwisata yang ada di TimorLeste.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0378,Fungsi tampil wisata (SKPL-M-Guide-01-01) Fungsi ini merupakan fungsi yang digunakan untuk menampilkan informasi wisata yang ada di Timor-Leste.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0379,Fungsi tampil wisata (Rating)(SKPL-M-Guide01-02) Fungsi ini merupakan fungsi yang digunakan untuk menampilkan informasi wisata yang sudah dirating berdasarkan pwngguna wisata masa lapau yang ada di Timor-Leste.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0380,Fungsi tampil Konsultasi (SKPL-M-Guide-02) Fungsi tampil kosultasi merupakan fungsi yang digunakan untuk menampilkan informasi berdasarkan atribut yang dijadikan parameter dalam membantu wisatawan untuk merencanakan destinasinya -UAJY dan bersifat rahasia.,1,0,,atribut yang dijadikan parameter,skpl_pdf,skpl_04_mguide_wisata
+REQ-0381,Fungsi tampil Kategori (SKPL-M-Guide-03) Fungsi tampil kategori merupakan fungsi yang digunakan untuk menampilkan informasi wisata berdasarkan tipe wisata yang ada di Timor-Leste.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0382,Fungsi tampil Tipe Wisata (SKPL-M-Guide-0301) Fungsi ini merupakan fungsi yang digunakan untuk menampilkan informasi tipe wisata modern yang ada di Timor-Leste.,1,0,,modern,skpl_pdf,skpl_04_mguide_wisata
+REQ-0383,Fungsi tampil Rating Wisata (SKPL-M-Guide-0302) Fungsi ini merupakan fungsi yang digunakan untuk menampilkan informasi tipe wisata yang sudah dirating berdasarkan obyek wisata yang ada di Timor-Leste.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0384,Keterbatasan perangkat lunak Menggunakan perangkat lunak Android dengan versi minimal Android 3.0 (Honeycomb) dan versi maksimal Android 4.4 (KitKat).,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0385,Sistem ini hanya bisa dijalankan pada perangkat mobile yang menggunakan sistem operasi Android.,0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0386,"Antarmuka pemakai Pengguna berinteraksi dengan antarmuka yang ditampilkan oleh aplikasi M-Guide berupa teks, gambar dan maps.",0,0,,,skpl_pdf,skpl_04_mguide_wisata
+REQ-0387,Autentikasi Pengguna: Sistem harus menyediakan fitur login dan logout sesuai dengan peran pengguna.,0,0,,,skpl_pdf,skpl_05_manajemen_restoran
+REQ-0388,"Manajemen Pesanan: Sistem harus memungkinkan pengguna untuk membuat, melihat, dan memperbarui status pesanan.",0,0,,,skpl_pdf,skpl_05_manajemen_restoran
+REQ-0389,Pengelolaan Meja: Sistem harus menyediakan fitur untuk mengelola meja dan reservasi.,0,0,,,skpl_pdf,skpl_05_manajemen_restoran
+REQ-0390,Pengelolaan Inventori: Sistem harus memungkinkan pengelolaan stok bahan makanan dan barang lainnya.,1,0,,lainnya,skpl_pdf,skpl_05_manajemen_restoran
+REQ-0391,Pengelolaan Keuangan: Sistem harus mencatat transaksi dan menyajikan laporan keuangan.,0,0,,,skpl_pdf,skpl_05_manajemen_restoran
+REQ-0392,"Manajemen Karyawan: Sistem harus memungkinkan manajemen data karyawan dan jadwal kerja (Dennis et al., 2015).",0,0,,,skpl_pdf,skpl_05_manajemen_restoran
+REQ-0393,Pustakawan dapat menghapus data buku dan anggota yang tidak aktif.,0,1,koordinasi,data buku dan anggota yang tidak aktif,ai_augmentasi,sintetis_perpustakaan
+REQ-0394,Sistem menampilkan daftar mahasiswa dan dosen yang memiliki tunggakan denda.,0,1,koordinasi,mahasiswa dan dosen yang memiliki tunggakan denda,ai_augmentasi,sintetis_perpustakaan
+REQ-0395,Anggota dapat memesan buku atau jurnal yang sedang dipinjam.,0,1,koordinasi,buku atau jurnal yang sedang dipinjam,ai_augmentasi,sintetis_perpustakaan
+REQ-0396,Sistem mengarsipkan katalog dan riwayat peminjaman yang berumur lebih dari 5 tahun.,0,1,koordinasi,katalog dan riwayat peminjaman yang berumur lebih dari 5 tahun,ai_augmentasi,sintetis_perpustakaan
+REQ-0397,Petugas memverifikasi formulir dan kartu identitas yang diunggah anggota.,0,1,koordinasi,formulir dan kartu identitas yang diunggah anggota,ai_augmentasi,sintetis_perpustakaan
+REQ-0398,Sistem mengirim notifikasi kepada anggota dan petugas yang terlambat memperbarui data.,0,1,koordinasi,anggota dan petugas yang terlambat memperbarui data,ai_augmentasi,sintetis_perpustakaan
+REQ-0399,Petugas menghubungi anggota setelah dia menerima laporan keterlambatan.,0,1,rujukan,dia,ai_augmentasi,sintetis_perpustakaan
+REQ-0400,Sistem mencocokkan data buku dengan data peminjaman lalu menghapusnya.,0,1,rujukan,menghapusnya,ai_augmentasi,sintetis_perpustakaan
+REQ-0401,Pustakawan mengirim daftar koleksi kepada kepala perpustakaan agar ia dapat memperbaruinya.,0,1,rujukan,ia,ai_augmentasi,sintetis_perpustakaan
+REQ-0402,Sistem menampilkan buku dan jurnal terbaru yang tersedia.,1,1,koordinasi,terbaru; buku dan jurnal terbaru yang tersedia,ai_augmentasi,sintetis_perpustakaan
+REQ-0403,Sistem harus cepat memproses peminjaman dan pengembalian yang tertunda.,1,1,koordinasi,cepat; peminjaman dan pengembalian yang tertunda,ai_augmentasi,sintetis_perpustakaan
+REQ-0404,Anggota dapat mencari dengan mudah judul atau penulis yang populer.,1,1,koordinasi,mudah; populer; judul atau penulis yang populer,ai_augmentasi,sintetis_perpustakaan
+REQ-0405,Sistem menyimpan data pinjaman di basis data cadangan agar ia dapat diakses dengan cepat.,1,1,rujukan,cepat; ia,ai_augmentasi,sintetis_perpustakaan
+REQ-0406,Halaman katalog harus nyaman digunakan oleh anggota.,1,0,,nyaman,ai_augmentasi,sintetis_perpustakaan
+REQ-0407,Laporan peminjaman disajikan dalam tampilan yang menarik.,1,0,,menarik,ai_augmentasi,sintetis_perpustakaan
+REQ-0408,Sistem menghitung denda Rp1.000 per hari dan menampilkannya pada halaman pengembalian.,0,0,,,ai_augmentasi,sintetis_perpustakaan
+REQ-0409,Perawat dapat mengubah jadwal dokter dan pasien yang sudah dikonfirmasi.,0,1,koordinasi,jadwal dokter dan pasien yang sudah dikonfirmasi,ai_augmentasi,sintetis_klinik
+REQ-0410,Sistem menampilkan resep dan hasil laboratorium yang belum diverifikasi.,0,1,koordinasi,resep dan hasil laboratorium yang belum diverifikasi,ai_augmentasi,sintetis_klinik
+REQ-0411,Admin dapat menonaktifkan akun perawat atau dokter yang sedang cuti.,0,1,koordinasi,perawat atau dokter yang sedang cuti,ai_augmentasi,sintetis_klinik
+REQ-0412,Sistem mencetak kuitansi dan surat rujukan yang ditandatangani dokter.,0,1,koordinasi,kuitansi dan surat rujukan yang ditandatangani dokter,ai_augmentasi,sintetis_klinik
+REQ-0413,Pasien lansia dan anak yang tidak memiliki wali didaftarkan melalui loket khusus lansia.,0,1,koordinasi,pasien lansia dan anak yang tidak memiliki wali,ai_augmentasi,sintetis_klinik
+REQ-0414,Petugas memisahkan berkas rawat jalan dan rawat inap yang sudah lengkap.,1,1,koordinasi,lengkap; rawat jalan dan rawat inap yang sudah lengkap,ai_augmentasi,sintetis_klinik
+REQ-0415,Dokter memberi tahu pasien bahwa ia harus memperbarui jadwal kontrol.,0,1,rujukan,ia,ai_augmentasi,sintetis_klinik
+REQ-0416,Sistem menautkan hasil laboratorium ke rekam medis sebelum mengirimkannya kepada pasien.,0,1,rujukan,mengirimkannya,ai_augmentasi,sintetis_klinik
+REQ-0417,Perawat menyerahkan tablet kepada pasien setelah dia mengisi keluhan.,0,1,rujukan,dia,ai_augmentasi,sintetis_klinik
+REQ-0418,Sistem menampilkan obat dan alat medis yang hampir habis.,1,1,koordinasi,hampir habis; obat dan alat medis yang hampir habis,ai_augmentasi,sintetis_klinik
+REQ-0419,Sistem harus melindungi rekam medis dan data tagihan pasien dengan aman.,1,1,koordinasi,aman; rekam medis dan data tagihan pasien,ai_augmentasi,sintetis_klinik
+REQ-0420,Sistem memprioritaskan pasien anak dan lansia yang kondisinya parah.,1,1,koordinasi,parah; pasien anak dan lansia yang kondisinya parah,ai_augmentasi,sintetis_klinik
+REQ-0421,Sistem mengirim pengingat kepada dokter dan pasien sebelum jadwalnya dalam waktu yang cukup.,1,1,rujukan,cukup; jadwalnya,ai_augmentasi,sintetis_klinik
+REQ-0422,Antarmuka pendaftaran pasien harus ramah pengguna.,1,0,,ramah pengguna,ai_augmentasi,sintetis_klinik
+REQ-0423,Pencarian rekam medis harus berjalan cepat.,1,0,,cepat,ai_augmentasi,sintetis_klinik
+REQ-0424,Sistem menyimpan tekanan darah dan suhu tubuh pada rekam medis kunjungan hari itu.,0,0,,,ai_augmentasi,sintetis_klinik
+REQ-0425,Penjual dapat menyembunyikan produk dan ulasan yang dilaporkan pembeli.,0,1,koordinasi,produk dan ulasan yang dilaporkan pembeli,ai_augmentasi,sintetis_toko_daring
+REQ-0426,Sistem membatalkan pesanan dan voucer yang melewati batas waktu 24 jam.,0,1,koordinasi,pesanan dan voucer yang melewati batas waktu 24 jam,ai_augmentasi,sintetis_toko_daring
+REQ-0427,Admin dapat memblokir penjual atau pembeli yang melanggar aturan.,0,1,koordinasi,penjual atau pembeli yang melanggar aturan,ai_augmentasi,sintetis_toko_daring
+REQ-0428,Sistem memberikan diskon untuk sepatu dan tas berwarna hitam.,0,1,koordinasi,sepatu dan tas berwarna hitam,ai_augmentasi,sintetis_toko_daring
+REQ-0429,Sistem mengirim faktur dan bukti bayar yang sudah diverifikasi ke surel pembeli.,0,1,koordinasi,faktur dan bukti bayar yang sudah diverifikasi,ai_augmentasi,sintetis_toko_daring
+REQ-0430,Pembeli dapat mengembalikan barang rusak atau tidak sesuai pesanan yang dibeli saat promo.,0,1,koordinasi,barang rusak atau tidak sesuai pesanan yang dibeli saat promo,ai_augmentasi,sintetis_toko_daring
+REQ-0431,Sistem meneruskan keluhan pembeli kepada penjual agar ia dapat menutup kasus.,0,1,rujukan,ia,ai_augmentasi,sintetis_toko_daring
+REQ-0432,Admin memindahkan produk dari etalase ke arsip lalu menguncinya.,0,1,rujukan,menguncinya,ai_augmentasi,sintetis_toko_daring
+REQ-0433,Kurir menghubungi pembeli ketika dia sudah berada di titik antar.,0,1,rujukan,dia,ai_augmentasi,sintetis_toko_daring
+REQ-0434,Sistem menampilkan toko dan produk terpercaya di halaman utama.,1,1,koordinasi,terpercaya; toko dan produk terpercaya,ai_augmentasi,sintetis_toko_daring
+REQ-0435,Sistem merekomendasikan aksesori dan pakaian yang relevan.,1,1,koordinasi,relevan; aksesori dan pakaian yang relevan,ai_augmentasi,sintetis_toko_daring
+REQ-0436,Proses pembayaran dan pengiriman yang gagal harus ditangani dengan baik.,1,1,koordinasi,baik; pembayaran dan pengiriman yang gagal,ai_augmentasi,sintetis_toko_daring
+REQ-0437,Sistem menggabungkan keranjang dengan daftar keinginan agar ia mudah dikelola.,1,1,rujukan,mudah; ia,ai_augmentasi,sintetis_toko_daring
+REQ-0438,Halaman utama toko harus terlihat modern.,1,0,,modern,ai_augmentasi,sintetis_toko_daring
+REQ-0439,Sistem harus mampu menangani banyak transaksi.,1,0,,banyak,ai_augmentasi,sintetis_toko_daring
+REQ-0440,Pembeli dapat membayar melalui transfer bank atau dompet digital.,0,0,,,ai_augmentasi,sintetis_toko_daring
+REQ-0441,Staf dapat mengekspor nilai dan presensi mahasiswa yang berstatus aktif.,0,1,koordinasi,nilai dan presensi mahasiswa yang berstatus aktif,ai_augmentasi,sintetis_akademik
+REQ-0442,Sistem mengunci mata kuliah dan kelas yang belum memiliki dosen.,0,1,koordinasi,mata kuliah dan kelas yang belum memiliki dosen,ai_augmentasi,sintetis_akademik
+REQ-0443,Kaprodi dapat menyetujui proposal dan laporan magang yang diajukan pekan ini.,0,1,koordinasi,proposal dan laporan magang yang diajukan pekan ini,ai_augmentasi,sintetis_akademik
+REQ-0444,Sistem mengirim undangan kepada mahasiswa dan alumni yang belum mengisi kuesioner.,0,1,koordinasi,mahasiswa dan alumni yang belum mengisi kuesioner,ai_augmentasi,sintetis_akademik
+REQ-0445,Dosen dapat menghapus tugas atau kuis yang sudah lewat tenggat.,0,1,koordinasi,tugas atau kuis yang sudah lewat tenggat,ai_augmentasi,sintetis_akademik
+REQ-0446,Admin memvalidasi ijazah dan transkrip yang dilegalisasi.,0,1,koordinasi,ijazah dan transkrip yang dilegalisasi,ai_augmentasi,sintetis_akademik
+REQ-0447,Dosen wali bertemu mahasiswa setelah ia menyelesaikan pengisian KRS.,0,1,rujukan,ia,ai_augmentasi,sintetis_akademik
+REQ-0448,Sistem menyalin kurikulum lama ke kurikulum baru kemudian menonaktifkannya.,0,1,rujukan,menonaktifkannya,ai_augmentasi,sintetis_akademik
+REQ-0449,Asisten mengirim rekap nilai kepada dosen sebelum dia mengunci kelas.,0,1,rujukan,dia,ai_augmentasi,sintetis_akademik
+REQ-0450,Sistem menampilkan pengumuman dan jadwal penting di beranda mahasiswa.,1,1,koordinasi,penting; pengumuman dan jadwal penting,ai_augmentasi,sintetis_akademik
+REQ-0451,Sistem memberi peringatan kepada mahasiswa dan dosen yang jarang hadir.,1,1,koordinasi,jarang; mahasiswa dan dosen yang jarang hadir,ai_augmentasi,sintetis_akademik
+REQ-0452,Sistem harus memproses pengajuan cuti dan beasiswa yang mendesak secepatnya.,1,1,koordinasi,secepatnya; pengajuan cuti dan beasiswa yang mendesak,ai_augmentasi,sintetis_akademik
+REQ-0453,Sistem menghubungkan forum kelas dengan modul tugas supaya ia lebih interaktif.,1,1,rujukan,interaktif; ia,ai_augmentasi,sintetis_akademik
+REQ-0454,Portal akademik harus andal selama masa pengisian KRS.,1,0,,andal,ai_augmentasi,sintetis_akademik
+REQ-0455,Laporan kehadiran harus mudah dipahami oleh orang tua.,1,0,,mudah,ai_augmentasi,sintetis_akademik
+REQ-0456,Mahasiswa dapat mengunduh transkrip dan jadwal kuliah dalam format PDF.,0,0,,,ai_augmentasi,sintetis_akademik
+REQ-0457,Resepsionis dapat membatalkan reservasi kamar dan ruang rapat yang belum dibayar.,0,1,koordinasi,reservasi kamar dan ruang rapat yang belum dibayar,ai_augmentasi,sintetis_hotel
+REQ-0458,Sistem menampilkan tamu dan karyawan yang berada di lantai tiga.,0,1,koordinasi,tamu dan karyawan yang berada di lantai tiga,ai_augmentasi,sintetis_hotel
+REQ-0459,Manajer dapat mengubah tarif kamar dan paket sarapan yang berlaku pada akhir pekan.,0,1,koordinasi,tarif kamar dan paket sarapan yang berlaku pada akhir pekan,ai_augmentasi,sintetis_hotel
+REQ-0460,Sistem menandai handuk dan seprai yang perlu diganti.,0,1,koordinasi,handuk dan seprai yang perlu diganti,ai_augmentasi,sintetis_hotel
+REQ-0461,Petugas memeriksa kamar tunggal atau ganda yang menghadap taman.,0,1,koordinasi,kamar tunggal atau ganda yang menghadap taman,ai_augmentasi,sintetis_hotel
+REQ-0462,Sistem mengembalikan deposit dan biaya layanan yang dibatalkan.,0,1,koordinasi,deposit dan biaya layanan yang dibatalkan,ai_augmentasi,sintetis_hotel
+REQ-0463,Resepsionis menelepon tamu setelah ia menerima konfirmasi pembayaran.,0,1,rujukan,ia,ai_augmentasi,sintetis_hotel
+REQ-0464,Sistem mencocokkan tagihan restoran dengan tagihan kamar lalu mencetaknya.,0,1,rujukan,mencetaknya,ai_augmentasi,sintetis_hotel
+REQ-0465,Supervisor memberikan daftar tugas kepada petugas kebersihan agar dia dapat memeriksanya.,0,1,rujukan,dia,ai_augmentasi,sintetis_hotel
+REQ-0466,Sistem menawarkan kamar dan layanan premium kepada tamu.,1,1,koordinasi,premium; kamar dan layanan premium,ai_augmentasi,sintetis_hotel
+REQ-0467,Sistem menampilkan fasilitas dan restoran terdekat dari kamar.,1,1,koordinasi,terdekat; fasilitas dan restoran terdekat,ai_augmentasi,sintetis_hotel
+REQ-0468,Sistem harus menyimpan data tamu dan pembayaran yang sensitif dengan aman.,1,1,koordinasi,aman; data tamu dan pembayaran yang sensitif,ai_augmentasi,sintetis_hotel
+REQ-0469,Sistem meneruskan permintaan tamu ke bagian layanan agar ia segera ditangani.,1,1,rujukan,segera; ia,ai_augmentasi,sintetis_hotel
+REQ-0470,Proses check-in harus praktis bagi tamu.,1,0,,praktis,ai_augmentasi,sintetis_hotel
+REQ-0471,Aplikasi pemesanan harus responsif pada jam sibuk.,1,0,,responsif,ai_augmentasi,sintetis_hotel
+REQ-0472,Sistem menampilkan nomor kamar dan tanggal check-out pada kartu digital tamu.,0,0,,,ai_augmentasi,sintetis_hotel
+REQ-0473,Staf gudang dapat memindahkan palet dan kontainer yang berlabel merah.,0,1,koordinasi,palet dan kontainer yang berlabel merah,ai_augmentasi,sintetis_gudang
+REQ-0474,Sistem memblokir pemasok dan kurir yang dokumennya kedaluwarsa.,0,1,koordinasi,pemasok dan kurir yang dokumennya kedaluwarsa,ai_augmentasi,sintetis_gudang
+REQ-0475,Sistem mencetak label untuk kardus dan peti yang akan dikirim hari ini.,0,1,koordinasi,kardus dan peti yang akan dikirim hari ini,ai_augmentasi,sintetis_gudang
+REQ-0476,Admin dapat menghapus kategori dan barang yang tidak memiliki stok.,0,1,koordinasi,kategori dan barang yang tidak memiliki stok,ai_augmentasi,sintetis_gudang
+REQ-0477,Petugas menghitung ulang bahan baku atau produk jadi yang disimpan di rak B.,0,1,koordinasi,bahan baku atau produk jadi yang disimpan di rak B,ai_augmentasi,sintetis_gudang
+REQ-0478,Sistem mencatat barang masuk dan barang retur yang belum diperiksa.,0,1,koordinasi,barang masuk dan barang retur yang belum diperiksa,ai_augmentasi,sintetis_gudang
+REQ-0479,Kepala gudang menegur staf ketika dia menemukan selisih stok.,0,1,rujukan,dia,ai_augmentasi,sintetis_gudang
+REQ-0480,Sistem membandingkan surat jalan dengan pesanan pembelian dan menyimpannya.,0,1,rujukan,menyimpannya,ai_augmentasi,sintetis_gudang
+REQ-0481,Operator menaruh pemindai di dekat printer sebelum mengisi dayanya.,0,1,rujukan,dayanya,ai_augmentasi,sintetis_gudang
+REQ-0482,Sistem memberi peringatan untuk obat dan makanan yang hampir kedaluwarsa.,1,1,koordinasi,hampir kedaluwarsa; obat dan makanan yang hampir kedaluwarsa,ai_augmentasi,sintetis_gudang
+REQ-0483,Sistem menampilkan pemasok dan barang unggulan pada dasbor.,1,1,koordinasi,unggulan; pemasok dan barang unggulan,ai_augmentasi,sintetis_gudang
+REQ-0484,Sistem mengurutkan pesanan dan retur yang mendesak secara otomatis.,1,1,koordinasi,mendesak; pesanan dan retur yang mendesak,ai_augmentasi,sintetis_gudang
+REQ-0485,Sistem mengintegrasikan pemindai dengan aplikasi stok agar ia bekerja lebih efisien.,1,1,rujukan,efisien; ia,ai_augmentasi,sintetis_gudang
+REQ-0486,Pembaruan stok harus dilakukan secara berkala.,1,0,,secara berkala,ai_augmentasi,sintetis_gudang
+REQ-0487,Dasbor gudang harus informatif.,1,0,,informatif,ai_augmentasi,sintetis_gudang
+REQ-0488,Sistem mengurangi stok sesuai jumlah barang pada surat jalan yang disetujui.,0,0,,,ai_augmentasi,sintetis_gudang
+REQ-0489,HRD dapat mengarsipkan data karyawan dan pelamar yang sudah tidak aktif.,0,1,koordinasi,data karyawan dan pelamar yang sudah tidak aktif,ai_augmentasi,sintetis_kepegawaian
+REQ-0490,Sistem menghitung tunjangan untuk manajer dan staf yang bekerja di luar kota.,0,1,koordinasi,manajer dan staf yang bekerja di luar kota,ai_augmentasi,sintetis_kepegawaian
+REQ-0491,Atasan dapat menolak pengajuan lembur dan cuti yang tidak disertai alasan.,0,1,koordinasi,pengajuan lembur dan cuti yang tidak disertai alasan,ai_augmentasi,sintetis_kepegawaian
+REQ-0492,Sistem mengirim slip gaji dan surat peringatan yang sudah ditandatangani.,0,1,koordinasi,slip gaji dan surat peringatan yang sudah ditandatangani,ai_augmentasi,sintetis_kepegawaian
+REQ-0493,Admin memperbarui jabatan atau divisi yang tercantum dalam surat keputusan.,0,1,koordinasi,jabatan atau divisi yang tercantum dalam surat keputusan,ai_augmentasi,sintetis_kepegawaian
+REQ-0494,Sistem memberikan akses kepada auditor dan pegawai keuangan yang bersertifikat.,0,1,koordinasi,auditor dan pegawai keuangan yang bersertifikat,ai_augmentasi,sintetis_kepegawaian
+REQ-0495,HRD menjadwalkan wawancara dengan pelamar setelah ia membaca berkas.,0,1,rujukan,ia,ai_augmentasi,sintetis_kepegawaian
+REQ-0496,Sistem memindahkan data kontrak dari tabel sementara ke tabel utama lalu mengosongkannya.,0,1,rujukan,mengosongkannya,ai_augmentasi,sintetis_kepegawaian
+REQ-0497,Manajer meminta staf membuat laporan yang akan ditandatanganinya.,0,1,rujukan,ditandatanganinya,ai_augmentasi,sintetis_kepegawaian
+REQ-0498,Sistem menampilkan karyawan dan tim berprestasi setiap bulan.,1,1,koordinasi,berprestasi; karyawan dan tim berprestasi,ai_augmentasi,sintetis_kepegawaian
+REQ-0499,Sistem merekomendasikan pelatihan dan sertifikasi yang cocok.,1,1,koordinasi,cocok; pelatihan dan sertifikasi yang cocok,ai_augmentasi,sintetis_kepegawaian
+REQ-0500,Sistem harus menangani absensi dan penggajian yang bermasalah dengan tepat.,1,1,koordinasi,tepat; absensi dan penggajian yang bermasalah,ai_augmentasi,sintetis_kepegawaian
+REQ-0501,Sistem menghubungkan modul cuti dengan modul penggajian agar ia akurat.,1,1,rujukan,akurat; ia,ai_augmentasi,sintetis_kepegawaian
+REQ-0502,Formulir pengajuan cuti harus sederhana.,1,0,,sederhana,ai_augmentasi,sintetis_kepegawaian
+REQ-0503,Sistem penggajian harus fleksibel terhadap perubahan kebijakan.,1,0,,fleksibel,ai_augmentasi,sintetis_kepegawaian
+REQ-0504,Karyawan dapat melihat sisa cuti dan riwayat lembur pada halaman profil.,0,0,,,ai_augmentasi,sintetis_kepegawaian
+REQ-0505,Petugas dapat membatalkan tiket bus dan kereta yang belum dicetak.,0,1,koordinasi,tiket bus dan kereta yang belum dicetak,ai_augmentasi,sintetis_transportasi
+REQ-0506,Sistem menampilkan sopir dan kendaraan yang sedang bertugas.,0,1,koordinasi,sopir dan kendaraan yang sedang bertugas,ai_augmentasi,sintetis_transportasi
+REQ-0507,Admin dapat menutup rute dan halte yang terdampak banjir.,0,1,koordinasi,rute dan halte yang terdampak banjir,ai_augmentasi,sintetis_transportasi
+REQ-0508,Sistem memberikan potongan harga kepada pelajar dan mahasiswa yang memiliki kartu anggota.,0,1,koordinasi,pelajar dan mahasiswa yang memiliki kartu anggota,ai_augmentasi,sintetis_transportasi
+REQ-0509,Penumpang dapat mengubah jadwal atau kursi yang sudah dipesan.,0,1,koordinasi,jadwal atau kursi yang sudah dipesan,ai_augmentasi,sintetis_transportasi
+REQ-0510,Sistem mengirim peringatan kepada operator dan sopir yang berada di zona rawan.,0,1,koordinasi,operator dan sopir yang berada di zona rawan,ai_augmentasi,sintetis_transportasi
+REQ-0511,Sopir melapor kepada petugas setelah dia tiba di terminal.,0,1,rujukan,dia,ai_augmentasi,sintetis_transportasi
+REQ-0512,Sistem mengganti jadwal keberangkatan dengan jadwal cadangan lalu mengumumkannya.,0,1,rujukan,mengumumkannya,ai_augmentasi,sintetis_transportasi
+REQ-0513,Penumpang meminta kondektur memeriksa tiketnya.,0,1,rujukan,tiketnya,ai_augmentasi,sintetis_transportasi
+REQ-0514,Sistem menampilkan rute dan jadwal tercepat menuju tujuan.,1,1,koordinasi,tercepat; rute dan jadwal tercepat,ai_augmentasi,sintetis_transportasi
+REQ-0515,Sistem menyediakan kursi dan bagasi yang memadai untuk rombongan.,1,1,koordinasi,memadai; kursi dan bagasi yang memadai,ai_augmentasi,sintetis_transportasi
+REQ-0516,Sistem menandai perjalanan dan kendaraan yang sering terlambat.,1,1,koordinasi,sering; perjalanan dan kendaraan yang sering terlambat,ai_augmentasi,sintetis_transportasi
+REQ-0517,Sistem menautkan peta dengan jadwal agar ia jelas bagi penumpang.,1,1,rujukan,jelas; ia,ai_augmentasi,sintetis_transportasi
+REQ-0518,Informasi keterlambatan harus disampaikan tepat waktu.,1,0,,tepat waktu,ai_augmentasi,sintetis_transportasi
+REQ-0519,Aplikasi tiket harus stabil saat musim liburan.,1,0,,stabil,ai_augmentasi,sintetis_transportasi
+REQ-0520,Sistem menerbitkan kode QR untuk setiap tiket yang sudah dibayar.,0,0,,,ai_augmentasi,sintetis_transportasi
