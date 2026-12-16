@@ -1,0 +1,120 @@
+{
+  "threshold": 0.55,
+  "cv": {
+    "best_threshold": 0.55,
+    "oof_metrics": {
+      "macro_f1": 0.7858991373589914,
+      "vague_precision": 0.8921568627450981,
+      "vague_recall": 0.7711864406779662,
+      "vague_f1": 0.8272727272727273,
+      "ambigu_precision": 0.6754966887417219,
+      "ambigu_recall": 0.8292682926829268,
+      "ambigu_f1": 0.7445255474452555
+    }
+  },
+  "test_seeds": [
+    {
+      "macro_f1": 0.3333333333333333,
+      "vague_precision": 0.6666666666666666,
+      "vague_recall": 0.6666666666666666,
+      "vague_f1": 0.6666666666666666,
+      "ambigu_precision": 0.0,
+      "ambigu_recall": 0.0,
+      "ambigu_f1": 0.0,
+      "seed": 42,
+      "confusion_matrices": {
+        "vague": [
+          [
+            62,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "ambigu": [
+          [
+            61,
+            4
+          ],
+          [
+            5,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "macro_f1": 0.3333333333333333,
+      "vague_precision": 0.6666666666666666,
+      "vague_recall": 0.6666666666666666,
+      "vague_f1": 0.6666666666666666,
+      "ambigu_precision": 0.0,
+      "ambigu_recall": 0.0,
+      "ambigu_f1": 0.0,
+      "seed": 123,
+      "confusion_matrices": {
+        "vague": [
+          [
+            62,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "ambigu": [
+          [
+            59,
+            6
+          ],
+          [
+            5,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "macro_f1": 0.3,
+      "vague_precision": 0.75,
+      "vague_recall": 0.5,
+      "vague_f1": 0.6,
+      "ambigu_precision": 0.0,
+      "ambigu_recall": 0.0,
+      "ambigu_f1": 0.0,
+      "seed": 456,
+      "confusion_matrices": {
+        "vague": [
+          [
+            63,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "ambigu": [
+          [
+            57,
+            8
+          ],
+          [
+            5,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "test_macro_f1_mean": 0.3222222222222222,
+  "test_macro_f1_std": 0.01571348402636772,
+  "bootstrap_vs_tfidf": {
+    "diff_mean": 0.1588046701528415,
+    "ci_low": -0.0535676088617265,
+    "ci_high": 0.3411764705882353
+  }
+}
