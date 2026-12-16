@@ -1,0 +1,8 @@
+torch
+transformers
+pandas
+scikit-learn
+pyyaml
+matplotlib
+gradio
+pytest
