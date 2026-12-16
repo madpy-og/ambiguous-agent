@@ -7,3 +7,4 @@ __pycache__/
 .venv/
 venv/
 Deteksi_Ambiguitas_Madda_Athia_Rahman.ipynb
+data/raw/sources/
